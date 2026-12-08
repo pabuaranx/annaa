@@ -1,0 +1,35 @@
+name: Update Pl
+
+on:
+  schedule:
+    # Jalan otomatis setiap 10 menit
+    - cron: '*/10 * * * *'
+  workflow_dispatch: # Supaya bisa diklik manual "Run workflow"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: curl, mbstring
+
+      - name: Jalankan Generator M3U
+        run: php getoo.php
+
+      - name: Commit & Push jika ada perubahan
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add rama_cachee segera/rama_upcoming
+          git diff --staged --quiet || git commit -m "chore: auto update playlist m3u"
+          git push
