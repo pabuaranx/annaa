@@ -2,7 +2,7 @@
 declare(strict_types=1);
 /**
  * generate.php — Generator Playlist M3U Statis untuk GitHub Actions
- * Dilengkapi verifikasi otomatis URL .m3u8 (#EXTM3U) agar link mati tidak masuk.
+ * Mengadopsi struktur #EXTINF, #EXTVLCOPT, dan URL siaran ala sync_rbtv.py
  */
 
 if (!function_exists('str_starts_with')) {
@@ -19,24 +19,28 @@ function to_upper(string $text): string {
     return function_exists('mb_strtoupper') ? mb_strtoupper($text, 'UTF-8') : strtoupper($text);
 }
 
-const API                 = 'https://apis-data10.tcllu137fien.ru';
-const ORIGIN              = 'https://www.rbtv77.com';
-const API_UA              = 'rbapp/--dg-snd-tv-323/3.0.323/android_10/10/Brand_model_arm64-v8a/Asia/Jakarta/en';
-const REF1                = 'https://mimi01eo.fut0newsiryroquite.cfd/';
-const REF2                = 'https://teagan01bp.mvksstick9uq6cprotection.cfd/';
-const MEDIA_UA            = 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36';
-const DIGIT               = '1';
-const LANG                = 34;
-const FALLBACK_VIDEO_URL  = 'https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4';
-const DONATION_LOGO_URL   = 'https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg';
-const DONATION_VIDEO_URL  = 'https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4';
-const DEFAULT_LOGO        = 'https://defira.my.id/sett/ev-kecil.webp';
-const LOGO_WORKER_URL     = 'https://rbtv-superfull.gbrn.workers.dev/datarbtv';
-const M3U_OUTPUT_FILE     = __DIR__ . '/rama_cachee';
-const UPCOMING_DIR        = __DIR__ . '/segera';
-const UPCOMING_M3U_FILE   = __DIR__ . '/segera/rama_upcoming';
-const UPCOMING_WINDOW_MIN = 30;
+const API                   = 'https://apis-data10.tcllu137fien.ru';
+const ORIGIN                = 'https://www.rbtv77.com';
+const API_UA                = 'rbapp/--dg-snd-tv-323/3.0.323/android_10/10/Brand_model_arm64-v8a/Asia/Jakarta/en';
+const REF1                  = 'https://mimi01eo.fut0newsiryroquite.cfd/';
+const REF2                  = 'https://teagan01bp.mvksstick9uq6cprotection.cfd/';
+const MEDIA_UA              = 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36';
+const DIGIT                 = '1';
+const LANG                  = 34;
+const FALLBACK_VIDEO_URL    = 'https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4';
+const DONATION_LOGO_URL     = 'https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg';
+const DONATION_VIDEO_URL    = 'https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4';
+const DEFAULT_LOGO          = 'https://defira.my.id/sett/ev-kecil.webp';
+const LOGO_WORKER_URL       = 'https://rbtv-superfull.gbrn.workers.dev/datarbtv';
+const M3U_OUTPUT_FILE       = __DIR__ . '/rama_cachee.m3u';
+const UPCOMING_DIR          = __DIR__ . '/segera';
+const UPCOMING_M3U_FILE     = __DIR__ . '/segera/rama_upcoming.m3u';
+const UPCOMING_WINDOW_MIN   = 30;
 const MAX_STREAMS_PER_MATCH = 3;
+
+// Kosongkan jika ingin memakai URL stream terverifikasi langsung;
+// isi dengan URL worker/resolver (mis. 'https://worker-anda.workers.dev') jika memakai resolver eksternal.
+const RESOLVER_BASE_URL     = '';
 
 const SPORT_BUCKETS = [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 90];
 
@@ -345,7 +349,6 @@ function resolve_verified_live_streams(array $liveRows, string $ref): array {
     $apiHeaders = ['User-Agent: ' . API_UA, 'origin: ' . ORIGIN];
     $g = geo();
 
-    // 1. Ambil detail match untuk semua pertandingan LIVE secara paralel
     $detailReqs = [];
     foreach ($liveRows as $mt) {
         $id = (int) $mt['id'];
@@ -358,7 +361,6 @@ function resolve_verified_live_streams(array $liveRows, string $ref): array {
     }
     $detailRes = http_multi_get($detailReqs, 8);
 
-    // 2. Kumpulkan hingga MAX_STREAMS_PER_MATCH stream per match & request stream detail secara paralel
     $streamReqs = [];
     $streamMeta = [];
     foreach ($liveRows as $mt) {
@@ -397,7 +399,6 @@ function resolve_verified_live_streams(array $liveRows, string $ref): array {
 
     $streamRes = http_multi_get($streamReqs, 8);
 
-    // 3. Decode kandidat URL & verifikasi isi #EXTM3U secara paralel
     $candidates = [];
     foreach ($streamRes as $reqKey => $res) {
         if ($res['code'] !== 200 || $res['body'] === '') continue;
@@ -419,7 +420,6 @@ function resolve_verified_live_streams(array $liveRows, string $ref): array {
 
     $verifiedUrls = verify_m3u8_urls_parallel($candidates, $ref);
 
-    // Pilih kandidat tervalidasi dengan prioritas terkecil (idx 0, lalu 1, dst.) per matchId
     $resolvedByMatch = [];
     foreach ($streamMeta as $reqKey => $meta) {
         if (!isset($verifiedUrls[$reqKey])) continue;
@@ -494,6 +494,44 @@ function resolve_match_logo(array $mt, array $wItem, array $byName, string $grou
     return $logo !== '' ? $logo : DEFAULT_LOGO;
 }
 
+/* ---------- Blok #EXTINF, #EXTVLCOPT & URL Siaran (Pola sync_rbtv.py) ---------- */
+function build_stream_url(int $matchId, int $sport, string $verifiedStreamUrl): string {
+    $resolver = rtrim(RESOLVER_BASE_URL, '/');
+    if ($resolver !== '') {
+        $token = rtrim(strtr(base64_encode($matchId . ':' . $sport), '+/', '-_'), '=');
+        return $resolver . '/live/' . $token . '.m3u8?s=0';
+    }
+    return $verifiedStreamUrl;
+}
+
+function render_m3u_item(
+    string $tvgId,
+    string $title,
+    string $logoUrl,
+    string $groupTitle,
+    string $streamUrl,
+    string $ref
+): string {
+    $safeTvgId = str_replace('"', '&quot;', $tvgId);
+    $safeName  = str_replace('"', '&quot;', $title);
+    $safeLogo  = str_replace('"', '&quot;', $logoUrl);
+    $safeGroup = str_replace('"', '&quot;', $groupTitle);
+
+    $lines = [
+        '#EXTINF:-1 tvg-id="' . $safeTvgId . '" tvg-name="' . $safeName . '" tvg-logo="' . $safeLogo . '" group-title="' . $safeGroup . '",' . $title,
+    ];
+    if ($ref !== '') {
+        $lines[] = '#EXTVLCOPT:http-referrer=' . $ref;
+    }
+    if (MEDIA_UA !== '') {
+        $lines[] = '#EXTVLCOPT:http-user-agent=' . MEDIA_UA;
+    }
+    $lines[] = $streamUrl;
+    $lines[] = '';
+
+    return implode("\n", $lines) . "\n";
+}
+
 /* ---------- Eksekusi Utama ---------- */
 echo "[" . date('Y-m-d H:i:s') . "] Mengambil daftar pertandingan...\n";
 
@@ -537,7 +575,6 @@ foreach (SPORT_BUCKETS as $b) {
 $ref = rb_referer();
 $streamUrls = resolve_verified_live_streams($liveRows, $ref);
 
-// Filter hanya match LIVE yang memiliki link .m3u8 terverifikasi (#EXTM3U)
 $verifiedLiveRows = [];
 foreach ($liveRows as $mt) {
     $id = (int) $mt['id'];
@@ -563,7 +600,8 @@ $addedDonasiMain = [];
 
 foreach ($verifiedLiveRows as $mt) {
     $matchId = (int) $mt['id'];
-    $streamUrl = $streamUrls[$matchId];
+    $sport   = (int) $mt['sport'];
+    $verifiedUrl = $streamUrls[$matchId];
 
     $hasMain = true;
     [$hm, $dmy] = wib((int) $mt['ts']);
@@ -581,15 +619,9 @@ foreach ($verifiedLiveRows as $mt) {
         $outMain .= donation_entry($group);
     }
 
-    $safeLogo  = str_replace('"', '&quot;', resolve_match_logo($mt, $wItem, $byName, $event));
-    $safeGroup = str_replace('"', '&quot;', $group);
-
-    $outMain .= '#EXTINF:-1 tvg-logo="' . $safeLogo . '" group-title="' . $safeGroup . '", ' . $title . "\n";
-    $outMain .= '#EXTVLCOPT:http-user-agent=' . MEDIA_UA . "\n";
-    $outMain .= '#EXTVLCOPT:http-origin=' . ORIGIN . "\n";
-    $outMain .= '#EXTVLCOPT:http-referrer=' . $ref . "\n";
-    $outMain .= '#EXTVLCOPT:http-header=Referer: ' . $ref . "\n";
-    $outMain .= $streamUrl . "\n\n";
+    $logo      = resolve_match_logo($mt, $wItem, $byName, $event);
+    $streamUrl = build_stream_url($matchId, $sport, $verifiedUrl);
+    $outMain  .= render_m3u_item('rbtv-' . $matchId, $title, $logo, $group, $streamUrl, $ref);
 }
 
 foreach ($upcomingRows as $mt) {
@@ -610,18 +642,14 @@ foreach ($upcomingRows as $mt) {
         $outMain .= donation_entry($group);
     }
 
-    $safeLogo  = str_replace('"', '&quot;', resolve_match_logo($mt, $wItem, $byName, $event));
-    $safeGroup = str_replace('"', '&quot;', $group);
-
-    $outMain .= '#EXTINF:-1 tvg-logo="' . $safeLogo . '" group-title="' . $safeGroup . '", ' . $title . "\n";
-    $outMain .= FALLBACK_VIDEO_URL . "\n\n";
+    $logo     = resolve_match_logo($mt, $wItem, $byName, $event);
+    $outMain .= render_m3u_item('rbtv-' . $matchId, $title, $logo, $group, FALLBACK_VIDEO_URL, '');
 }
 
 if (!$hasMain) {
     $defaultGroup = to_upper(SPORT_LABEL[0]);
     $outMain .= donation_entry($defaultGroup);
-    $outMain .= '#EXTINF:-1 tvg-logo="' . DEFAULT_LOGO . '" group-title="' . str_replace('"', '&quot;', $defaultGroup) . '",' . to_upper('Waiting Event - BG') . "\n";
-    $outMain .= FALLBACK_VIDEO_URL . "\n";
+    $outMain .= render_m3u_item('rbtv-waiting', to_upper('Waiting Event - BG'), DEFAULT_LOGO, $defaultGroup, FALLBACK_VIDEO_URL, '');
 }
 
 file_put_contents(M3U_OUTPUT_FILE, $outMain);
@@ -653,18 +681,14 @@ foreach ($upcomingRows as $mt) {
         $outUp .= donation_entry($group);
     }
 
-    $safeLogo  = str_replace('"', '&quot;', resolve_match_logo($mt, $wItem, $byName, $event));
-    $safeGroup = str_replace('"', '&quot;', $group);
-
-    $outUp .= '#EXTINF:-1 tvg-logo="' . $safeLogo . '" group-title="' . $safeGroup . '", ' . $title . "\n";
-    $outUp .= FALLBACK_VIDEO_URL . "\n\n";
+    $logo   = resolve_match_logo($mt, $wItem, $byName, $event);
+    $outUp .= render_m3u_item('rbtv-' . $matchId, $title, $logo, $group, FALLBACK_VIDEO_URL, '');
 }
 
 if (!$hasUp) {
     $defaultGroup = to_upper(SPORT_LABEL[0]);
     $outUp .= donation_entry($defaultGroup);
-    $outUp .= '#EXTINF:-1 tvg-logo="' . DEFAULT_LOGO . '" group-title="' . str_replace('"', '&quot;', $defaultGroup) . '",' . to_upper('Waiting Event - BG') . "\n";
-    $outUp .= FALLBACK_VIDEO_URL . "\n";
+    $outUp .= render_m3u_item('rbtv-waiting', to_upper('Waiting Event - BG'), DEFAULT_LOGO, $defaultGroup, FALLBACK_VIDEO_URL, '');
 }
 
 file_put_contents(UPCOMING_M3U_FILE, $outUp);
