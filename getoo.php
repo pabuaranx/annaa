@@ -32,9 +32,9 @@ const DONATION_LOGO_URL   = 'https://static.vecteezy.com/system/resources/previe
 const DONATION_VIDEO_URL  = 'https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4';
 const DEFAULT_LOGO        = 'https://defira.my.id/sett/ev-kecil.webp';
 const LOGO_WORKER_URL     = 'https://rbtv-superfull.gbrn.workers.dev/datarbtv';
-const M3U_OUTPUT_FILE     = __DIR__ . '/rama_cachee.m3u';
+const M3U_OUTPUT_FILE     = __DIR__ . '/rama_cachee';
 const UPCOMING_DIR        = __DIR__ . '/segera';
-const UPCOMING_M3U_FILE   = __DIR__ . '/segera/rama_upcoming.m3u';
+const UPCOMING_M3U_FILE   = __DIR__ . '/segera/rama_upcoming';
 const UPCOMING_WINDOW_MIN = 30;
 
 const SPORT_BUCKETS = [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 90];
