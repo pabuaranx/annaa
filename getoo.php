@@ -2,7 +2,7 @@
 declare(strict_types=1);
 /**
  * generate.php — Generator Playlist M3U Statis untuk GitHub Actions
- * Menghasilkan: rama_cachee.m3u & segera/rama_upcoming.m3u
+ * Dilengkapi verifikasi otomatis URL .m3u8 (#EXTM3U) agar link mati tidak masuk.
  */
 
 if (!function_exists('str_starts_with')) {
@@ -36,6 +36,7 @@ const M3U_OUTPUT_FILE     = __DIR__ . '/rama_cachee';
 const UPCOMING_DIR        = __DIR__ . '/segera';
 const UPCOMING_M3U_FILE   = __DIR__ . '/segera/rama_upcoming';
 const UPCOMING_WINDOW_MIN = 30;
+const MAX_STREAMS_PER_MATCH = 3;
 
 const SPORT_BUCKETS = [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 90];
 
@@ -85,6 +86,7 @@ function http_get(string $url, array $hdr, int $to = 10): array {
 }
 
 function http_multi_get(array $requests, int $to = 10): array {
+    if (empty($requests)) return [];
     $mh = curl_multi_init();
     $handles = [];
     foreach ($requests as $key => $req) {
@@ -115,17 +117,6 @@ function http_multi_get(array $requests, int $to = 10): array {
 
 function api_get(string $path): array {
     return http_get(API . $path, ['User-Agent: ' . API_UA, 'origin: ' . ORIGIN], 10);
-}
-
-function media_get(string $url, int $to = 8): array {
-    $r = ['code' => 0, 'body' => ''];
-    foreach ([rb_referer(), REF1, ''] as $ref) {
-        $h = ['User-Agent: ' . MEDIA_UA, 'origin: ' . rtrim($ref !== '' ? $ref : REF1, '/')];
-        if ($ref !== '') $h[] = 'Referer: ' . $ref;
-        $r = http_get($url, $h, $to);
-        if ($r['code'] === 200 && $r['body'] !== '' && strpos($r['body'], 'Forbidden') !== 0) return $r;
-    }
-    return $r;
 }
 
 /* ---------- Referer & Geo ---------- */
@@ -311,8 +302,44 @@ function parse_live_protobuf(string $body, int $bucket): array {
     return $out;
 }
 
-/* ---------- Resolve Direct Stream URLs (Paralel per Batch) ---------- */
-function resolve_all_live_streams(array $liveRows): array {
+/* ---------- Cek Apakah URL Benar-Benar M3U8 Valid (#EXTM3U) ---------- */
+function is_valid_m3u8_body(string $body, int $code): bool {
+    if ($code !== 200 || $body === '') return false;
+    $trimmed = ltrim($body);
+    if (stripos($trimmed, '<html') === 0 || stripos($trimmed, '<!doctype') === 0 || stripos($trimmed, 'Forbidden') === 0) {
+        return false;
+    }
+    return str_starts_with($trimmed, '#EXTM3U');
+}
+
+function verify_m3u8_urls_parallel(array $candidates, string $ref): array {
+    if (empty($candidates)) return [];
+
+    $headers = [
+        'User-Agent: ' . MEDIA_UA,
+        'origin: ' . rtrim($ref !== '' ? $ref : REF1, '/'),
+    ];
+    if ($ref !== '') {
+        $headers[] = 'Referer: ' . $ref;
+    }
+
+    $requests = [];
+    foreach ($candidates as $key => $url) {
+        $requests[$key] = ['url' => $url, 'hdr' => $headers];
+    }
+
+    $responses = http_multi_get($requests, 6);
+    $valid = [];
+    foreach ($responses as $key => $res) {
+        if (is_valid_m3u8_body($res['body'] ?? '', (int) ($res['code'] ?? 0))) {
+            $valid[$key] = $candidates[$key];
+        }
+    }
+    return $valid;
+}
+
+/* ---------- Resolve & Verifikasi Stream URLs Secara Paralel ---------- */
+function resolve_verified_live_streams(array $liveRows, string $ref): array {
     if (empty($liveRows)) return [];
 
     $apiHeaders = ['User-Agent: ' . API_UA, 'origin: ' . ORIGIN];
@@ -329,10 +356,11 @@ function resolve_all_live_streams(array $liveRows): array {
             'hdr' => $apiHeaders,
         ];
     }
-    $detailRes = http_multi_get($detailReqs, 10);
+    $detailRes = http_multi_get($detailReqs, 8);
 
-    // 2. Ambil stream URL (prioritas teratas) secara paralel
+    // 2. Kumpulkan hingga MAX_STREAMS_PER_MATCH stream per match & request stream detail secara paralel
     $streamReqs = [];
+    $streamMeta = [];
     foreach ($liveRows as $mt) {
         $id = (int) $mt['id'];
         $sp = (int) $mt['sport'];
@@ -345,39 +373,68 @@ function resolve_all_live_streams(array $liveRows): array {
         $streams = [];
         foreach (pb_all($p, 2) as $sm) {
             $s = pb_parse($sm);
-            $streams[] = ['streamId' => pb_var($s, 1), 'siteType' => pb_var($s, 9), 'prio' => pb_var($s, 8)];
+            $streams[] = [
+                'streamId' => pb_var($s, 1),
+                'siteType' => pb_var($s, 9),
+                'prio'     => pb_var($s, 8),
+            ];
         }
         usort($streams, static function ($a, $b) { return $a['prio'] <=> $b['prio']; });
 
-        if (!empty($streams[0])) {
-            $st = $streams[0];
+        $picked = array_slice($streams, 0, MAX_STREAMS_PER_MATCH);
+        foreach ($picked as $idx => $st) {
+            $reqKey = $id . '_' . $idx;
             $q = '/api/stream/detail?matchId=' . $id . '&sportType=' . $sp . '&streamId=' . $st['streamId']
                . '&siteType=' . $st['siteType'] . '&continent=' . urlencode($g['continent']) . '&country=' . urlencode($g['country'])
                . '&digit=' . DIGIT . '&withOriginal=false';
-            $streamReqs[$id] = [
+            $streamReqs[$reqKey] = [
                 'url' => API . $q,
                 'hdr' => $apiHeaders,
             ];
+            $streamMeta[$reqKey] = ['matchId' => $id, 'idx' => $idx];
         }
     }
-    $streamRes = http_multi_get($streamReqs, 10);
 
-    $resolved = [];
-    foreach ($streamRes as $id => $res) {
+    $streamRes = http_multi_get($streamReqs, 8);
+
+    // 3. Decode kandidat URL & verifikasi isi #EXTM3U secara paralel
+    $candidates = [];
+    foreach ($streamRes as $reqKey => $res) {
         if ($res['code'] !== 200 || $res['body'] === '') continue;
         $p = pb_payload($res['body']);
         if ($p === null) continue;
+
         foreach (pb_all($p, 2) as $sm) {
             $s = pb_parse($sm);
             $enc = pb_str($s, 4);
             if ($enc !== '') {
-                $resolved[$id] = decode_stream_url($enc);
+                $decoded = trim(decode_stream_url($enc));
+                if (preg_match('#^https?://#i', $decoded) === 1) {
+                    $candidates[$reqKey] = $decoded;
+                }
                 break;
             }
         }
     }
 
-    return $resolved;
+    $verifiedUrls = verify_m3u8_urls_parallel($candidates, $ref);
+
+    // Pilih kandidat tervalidasi dengan prioritas terkecil (idx 0, lalu 1, dst.) per matchId
+    $resolvedByMatch = [];
+    foreach ($streamMeta as $reqKey => $meta) {
+        if (!isset($verifiedUrls[$reqKey])) continue;
+        $mId = $meta['matchId'];
+        $idx = $meta['idx'];
+        if (!isset($resolvedByMatch[$mId]) || $idx < $resolvedByMatch[$mId]['idx']) {
+            $resolvedByMatch[$mId] = ['idx' => $idx, 'url' => $verifiedUrls[$reqKey]];
+        }
+    }
+
+    $final = [];
+    foreach ($resolvedByMatch as $mId => $info) {
+        $final[$mId] = $info['url'];
+    }
+    return $final;
 }
 
 /* ---------- Helper Formatting & Logos ---------- */
@@ -477,18 +534,26 @@ foreach (SPORT_BUCKETS as $b) {
     }
 }
 
-echo "Ditemukan: " . count($liveRows) . " LIVE, " . count($upcomingRows) . " UPCOMING (<= 30m)\n";
-
-$streamUrls = resolve_all_live_streams($liveRows);
 $ref = rb_referer();
+$streamUrls = resolve_verified_live_streams($liveRows, $ref);
 
-// Sort berdasarkan kategori & waktu
+// Filter hanya match LIVE yang memiliki link .m3u8 terverifikasi (#EXTM3U)
+$verifiedLiveRows = [];
+foreach ($liveRows as $mt) {
+    $id = (int) $mt['id'];
+    if (!empty($streamUrls[$id])) {
+        $verifiedLiveRows[] = $mt;
+    }
+}
+
+echo "Ditemukan: " . count($liveRows) . " LIVE mentah -> " . count($verifiedLiveRows) . " LIVE valid (#EXTM3U), " . count($upcomingRows) . " UPCOMING (<= 30m)\n";
+
 $sorter = static function ($a, $b) {
     $evA = sport_category($a);
     $evB = sport_category($b);
     return strcasecmp($evA, $evB) ?: ($a['ts'] <=> $b['ts']);
 };
-usort($liveRows, $sorter);
+usort($verifiedLiveRows, $sorter);
 usort($upcomingRows, $sorter);
 
 /* ---------- 1. Build Playlist Utama (rama_cachee.m3u) ---------- */
@@ -496,10 +561,9 @@ $outMain = "#EXTM3U\n";
 $hasMain = false;
 $addedDonasiMain = [];
 
-foreach ($liveRows as $mt) {
+foreach ($verifiedLiveRows as $mt) {
     $matchId = (int) $mt['id'];
-    $streamUrl = $streamUrls[$matchId] ?? '';
-    if ($streamUrl === '') continue; // Lewati jika link stream belum tersedia
+    $streamUrl = $streamUrls[$matchId];
 
     $hasMain = true;
     [$hm, $dmy] = wib((int) $mt['ts']);
