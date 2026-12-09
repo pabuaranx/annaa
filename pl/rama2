@@ -24,15 +24,15 @@ https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live1.quickscoreboardz.com/live/channel63.m3u8?wsSecret=74a70b8d8c2be8eebca955c2bb5b5634&wsABSTime=1796847179
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",Å¹´BWFÄ¸ÇÅ·¡ÅÈΜÆ»Å³ÈΜ 2026 COURT 1 HUYA
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1.flv?wsSecret=e793f8cfb154cd009034289fbd40cfd9&wsTime=6b1a6dbe&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1.flv?wsSecret=01fde4da9840a6876a16bf8cc7b213ea&wsTime=6b1a6e01&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",Å¹´BWFÄ¸ÇÅ·¡ÅÈΜÆ»Å³ÈΜ 2026 COURT 2 HUYA
-http://al.flv.huya.com/src/2356-0-0-2479087855022-10057-A-0-1-imgplus.flv?wsSecret=26cff69cc2966c1927c5b036625484ed&wsTime=6b1a6dc0&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/2356-0-0-2479087855022-10057-A-0-1-imgplus.flv?wsSecret=1403e87429e991762d192ae530d470ba&wsTime=6b1a6dfe&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",ÉÉ¨È² VS È¾Æ    2026Å¹´BWFÄ¸ÇÅ·¡ÅÈΜÆ»Å³ÈΜ HUYA CN
-http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=e5f7b31684d3bbf450fd9ad4bcda54c7&wsTime=6b1a6dd5&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=a488085d52b5f36297d05970d2b225bc&wsTime=6b1a6e10&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",ÉÉ¨È² VS È¾Æ    2026Å¹´BWFÄ¸ÇÅ·¡ÅÈΜÆ»Å³ÈΜ HUYA CN
-http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=0e0ca30fbb2679c59bb0d42cfd3ecbfc&wsTime=6b1a6dd6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=52b76e63257339ce7054b2390a808e9d&wsTime=6b1a6e11&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",Ç´Æ­BADMINTONÅ¹´Åº¦Æ»Å³ÈΜ BADMINTONÇ´Æ­ HUYA CN
-http://al.flv.huya.com/src/1199656255873-1199656255873-5842788851378028544-2399312635202-10057-A-0-1-imgplus.flv?wsSecret=c02034ce919aafed65919bfcc672181d&wsTime=6b1a6dd8&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/1199656255873-1199656255873-5842788851378028544-2399312635202-10057-A-0-1-imgplus.flv?wsSecret=c057819e6cfe459ea691b90e802bc343&wsTime=6b1a6e13&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",POLISH BILLIARDS CHAMPIONSHIPS  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -133,9 +133,9 @@ https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a6
 #UPCOMING_COUNT:17
 # ===== SOURCE 9 =====
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",Å¹´BWFÄ¸ÇÅ·¡ÅÈΜÆ»Å³ÈΜ 2026 COURT 1 HUYA
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1.flv?wsSecret=6594cb291267eb27e9f632924144d705&wsTime=6b1a6e44&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1.flv?wsSecret=2340c7802d8d3a41bdc83ea0d01ca35f&wsTime=6b1a6e82&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",Å¹´BWFÄ¸ÇÅ·¡ÅÈΜÆ»Å³ÈΜ 2026 COURT 2 HUYA
-http://al.flv.huya.com/src/2356-0-0-2479087855022-10057-A-0-1-imgplus.flv?wsSecret=9d5b71f7e973f67729c1b42a66ef946d&wsTime=6b1a6e3b&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/2356-0-0-2479087855022-10057-A-0-1-imgplus.flv?wsSecret=eacf4e161daa8d46817698c9c555ae72&wsTime=6b1a6e7d&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",08:30 WIB AUSTRALIA VS NEW ZEALAND CRICKET FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
