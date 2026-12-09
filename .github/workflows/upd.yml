@@ -1,0 +1,38 @@
+name: Update Pl Rama2
+
+on:
+  schedule:
+    # Jalan otomatis tiap 6 jam
+    - cron: '0 */6 * * *'
+  workflow_dispatch: # Biar bisa di-run manual dari tombol Run workflow
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Jalankan upd.py
+        run: python upd.py
+
+      - name: Commit & Push hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pl/rama2
+          git diff --cached --quiet || git commit -m "Update playlist rama2 otomatis"
+          git push
