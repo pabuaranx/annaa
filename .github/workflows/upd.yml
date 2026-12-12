@@ -2,8 +2,8 @@ name: Update Pl Rama2
 
 on:
   schedule:
-    # Jalan otomatis tiap 6 jam
-    - cron: '0 */6 * * *'
+    # Jalan otomatis tiap 15 menit
+    - cron: '*/25 * * * *'
   workflow_dispatch: # Biar bisa di-run manual dari tombol Run workflow
   push:
     branches: [ main ]
