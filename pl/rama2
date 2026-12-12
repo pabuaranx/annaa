@@ -1,39 +1,60 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
-# ===== SOURCE 1 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",14:00 WIB MNCTV SPORT ASEAN U16 GIRL'S FUTSAL CHAMPIONSHIP 2026 MNCTV
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8
 # ===== SOURCE 2 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB MADURA UNITED VS ADHYAKSA
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761858_1.m3u8?auth_key=1797150814-0-0-3a3486736b0fe8e1652efb87259e428a
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB MADURA UNITED VS ADHYAKSA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:45 WIB PENANG VS JOHOR DT MALAYSIA SUPER LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/syyyaAA.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",BWF WORLD TOUR FINALS 2026 COURT 1 HUYA
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=8241ae1ec80f5cc23de0e706afbe15ab&wsTime=6b1e43fb&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=3131704028123&uuid=1526155981&sdk_sid=1797059225387&a_block=0
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=9f2b18df37de1a7243a1c9a590e099a2&wsTime=6b1e723e&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=4723645761735&uuid=1517266928&sdk_sid=1797071047708&a_block=0
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",BWF WORLD TOUR FINALS COURT 1 WEIBISAI
+https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiHD.m3u8?txSecret=24b348da1a77fcb18b2693f7736e0c4d&txTime=6B1E1840
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",BWF WORLD TOUR FINALS COURT 2 WEIBISAI
+https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiSD.m3u8?txSecret=571103f07c5bd909b995df4702f92e17&txTime=6B1E1840
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:01:02 PM 12-12-2026
+#LAST_UPDATE:04:02 PM 12-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:4
+#LIVE_COUNT:6
 #UPCOMING_COUNT:0
-#EXTINF:-1 tvg-id="B0HVQNCCM4" tvg-name="UNITED ARAB EMIRATES U19 VS. NEPAL U19" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",UNITED ARAB EMIRATES U19 VS. NEPAL U19  PRIME SPORTS
+#EXTINF:-1 tvg-id="B0HQD26RL8" tvg-name="SOUTH AFRICA VS. INDIA" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",SOUTH AFRICA VS. INDIA  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSMN5GVN" tvg-name="ACC WOMEN'S U19 ASIA CUP 2026 - 3RD MATCH - UNITED ARAB EMIRATES WOMEN U19 VS NEPAL WOMEN U19" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",ACC WOMEN'S U19 ASIA CUP 2026 - 3RD MATCH - UNITED ARAB EMIRATES WOMEN U19 VS NEPAL WOMEN U19  PRIME SPORTS
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 tvg-id="B0HRY82NS2" tvg-name="BIG BASH LEAGUE 2026-27 - 1ST MATCH - MELBOURNE RENEGADES VS PERTH SCORCHERS" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",BIG BASH LEAGUE 2026-27 - 1ST MATCH - MELBOURNE RENEGADES VS PERTH SCORCHERS  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d558fc98e5c9a9af977c8e2548aeebd9:38965d0cf54bef90049023ed6806f9d9
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=34b7d7df9c966f3ee07a4775aad1e982:81bcfeb4e47b6b00d1c5b4be761435b3
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="NEW ZEALAND TOUR OF AUSTRALIA 2026-27 - 1ST TEST - AUSTRALIA VS NEW ZEALAND" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",NEW ZEALAND TOUR OF AUSTRALIA 2026-27 - 1ST TEST - AUSTRALIA VS NEW ZEALAND  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd
+#EXTINF:-1 tvg-id="B0HTGMH24X" tvg-name="ACC WOMEN'S U19 ASIA CUP 2026 - 4TH MATCH - BANGLADESH WOMEN U19 VS SRI LANKA WOMEN U19" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",ACC WOMEN'S U19 ASIA CUP 2026 - 4TH MATCH - BANGLADESH WOMEN U19 VS SRI LANKA WOMEN U19  PRIME SPORTS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd
+#EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="INDIA WOMEN TOUR OF SOUTH AFRICA 2026 - ONE-OFF TEST - SOUTH AFRICA WOMEN VS INDIA WOMEN" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",INDIA WOMEN TOUR OF SOUTH AFRICA 2026 - ONE-OFF TEST - SOUTH AFRICA WOMEN VS INDIA WOMEN  PRIME SPORTS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd
 # ===== SOURCE 5 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:20 WIB AUSTRALIA VS NEW ZEALAND CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -61,26 +82,66 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:20 WIB AUSTRALIA VS NEW ZEALAND CRICKET PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB WOMEN U19 ASIA CUP CRICKET WILLOW - AQ
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA WOMEN VS INDIA WOMEN CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c473887bddb7ddc3006774dd6c01b2d2:73dc0813618f7dd6bae38319462bc798
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzro3gwpzk/out/v1/32e8a2249059433b9a21a0ed2736cdc0/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB WOMEN U19 ASIA CUP CRICKET STARZPLAY - AQ
+#KODIPROP:inputstream.adaptive.license_key=3afca093706d4f60b266a597f558db01:39f371b255686f8bb20500ea8c2e2cd8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA WOMEN VS INDIA WOMEN CRICKET WILLOW - ALT
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3afca093706d4f60b266a597f558db01:39f371b255686f8bb20500ea8c2e2cd8
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA WOMEN VS INDIA WOMEN CRICKET SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA WOMEN VS INDIA WOMEN CRICKET A SPORTS HD
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA WOMEN VS INDIA WOMEN CRICKET HOTSTAR - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:50 WIB MELBOURNE RENEGADES VS PERTH SCORCHERS CRICKET WILLOW - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9bd1714b7ba5e830fbc516f6d98e52bb:9808694db3201698aede050a5318d384
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oxxff1lt22/out/v1/3794397295e0486f98b7ce66a4d597e3/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:50 WIB MELBOURNE RENEGADES VS PERTH SCORCHERS CRICKET FANCODE - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:50 WIB MELBOURNE RENEGADES VS PERTH SCORCHERS CRICKET WILLOW - ALT
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9bd1714b7ba5e830fbc516f6d98e52bb:9808694db3201698aede050a5318d384
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oxxff1lt22/out/v1/3794397295e0486f98b7ce66a4d597e3/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB WOMEN U19 ASIA CUP CRICKET WILLOW - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4aee74c472cc55866aef7fef0841ede6:3b2e530a5ce261cc07c5138715cfa653
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wy82xqkbrh/out/v1/b817332e3db94cce977f5378827d8c9f/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB WOMEN U19 ASIA CUP CRICKET PRIME VIDEO - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7cd419c242bf6215cd6e83c98a608e7f:31808649515951925a518201ac074106
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xkv4b28uc6/out/v1/6bddb3a3196140bc800addfbaaecc046/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB WOMEN U19 ASIA CUP CRICKET STARZPLAY - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
 https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB WOMEN U19 ASIA CUP CRICKET WILLOW- ALT
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB WOMEN U19 ASIA CUP CRICKET WILLOW- ALT
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c473887bddb7ddc3006774dd6c01b2d2:73dc0813618f7dd6bae38319462bc798
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzro3gwpzk/out/v1/32e8a2249059433b9a21a0ed2736cdc0/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB WOMEN U19 ASIA CUP CRICKET SONYLIV
+#KODIPROP:inputstream.adaptive.license_key=4aee74c472cc55866aef7fef0841ede6:3b2e530a5ce261cc07c5138715cfa653
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wy82xqkbrh/out/v1/b817332e3db94cce977f5378827d8c9f/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB WOMEN U19 ASIA CUP CRICKET SONYLIV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/criclive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=aac279f020900a27d355b5eb9b96fa10-1797050063711
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB WOMEN U19 ASIA CUP CRICKET TEN CRICKET HD
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=68559394b5d9034aaed3d2a57d1fab71-1797064463760
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB WOMEN U19 ASIA CUP CRICKET TEN CRICKET HD
 https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
 # ===== SOURCE 6 =====
 #PLAYLIST:Willow Cricket Event Info
@@ -91,39 +152,73 @@ https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
 #UPCOMING_COUNT:17
 # ===== SOURCE 9 =====
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" group-title="LIVE EVENT",BWF WORLD TOUR FINALS 2026 COURT 1 HUYA
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=8241ae1ec80f5cc23de0e706afbe15ab&wsTime=6b1e43fb&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=3131704028123&uuid=1526155981&sdk_sid=1797059225387&a_block=0
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=dd13976a5bcde2c98274470403531a01&wsTime=6b1e727f&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=2487773996946&uuid=1680826796&sdk_sid=1797071111525&a_block=0
 # ===== SOURCE 10 =====
+#EXTINF:-1 tvg-id="badminton_1" tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" tvg-name="" group-title="LIVE EVENT",BWF WORLD TOUR FINALS COURT 1 WEIBISAI
+https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiHD.m3u8?txSecret=24b348da1a77fcb18b2693f7736e0c4d&txTime=6B1E1840
+#EXTINF:-1 tvg-id="badminton_2" tvg-logo="https://i.ytimg.com/vi/X0nSArXZS3Y/maxresdefault.jpg" tvg-name="" group-title="LIVE EVENT",BWF WORLD TOUR FINALS COURT 2 WEIBISAI
+https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiSD.m3u8?txSecret=571103f07c5bd909b995df4702f92e17&txTime=6B1E1840
 # ===== SOURCE 15 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",13:00 WIB CENTRAL COAST MARINERS VS BRISBANE ROAR AUSTRALIA A-LEAGUE FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",17:00 WIB METALUL BUZAU VS CSM RESITA ROMANIA LIGA 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/AGGG.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",11:00 WIB ADELAIDE UNITED VS MACARTHUR FC AUSTRALIA A-LEAGUE FAWA
+http://193.47.62.41/hls/JUJUJUAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",16:50 WIB MELBOURNE RENEGADES W VS SYDNEY SIXERS W CRICKET BBL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/AGGG.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",08:30 WIB MMA BKFC 97 HENRY VS COLLARD MMA BKFC FAWA
+http://193.47.62.41/hls/JUJUJUA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",16:00 WIB ALPINE SKIING WORLD CUP ALPINE SKIING FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/AGGGA.m3u8
+http://193.47.62.44/hls/syyyaAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",16:00 WIB PERTH W VS MELBOURNE CITY W AUSTRALIA A-LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/syyyaAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:45 WIB PENANG VS JOHOR DT MALAYSIA SUPER LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/syyyaAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:40 WIB MELBOURNE VICTORY VS NEWCASTLE JETS AUSTRALIA A-LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/syyyaA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:30 WIB MELBOURNE UNITED VS TASMANIA JACKJUMPERS BASKETBALL NBL FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/syyya.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:00 WIB GOLF MAURITIUS OPEN GOLF FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/GOOO.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",14:30 WIB SOUTH AFRICA W VS INDIA W CRICKET FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.59/hls/QAQAQAAAA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",08:30 WIB AUSTRALIA VS NEW ZEALAND CRICKET FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/kyyyAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",BOXING : FURY VS JOSHUA BOXING --:-- SERVER 2 FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 17:30 WIB ERZURUMSPOR VS KASIMPASA TURKEY SUPER LIG FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://temp2.formaturamaxi.com.br/ppv.m3u8
+http://193.47.62.41/hls/JUJUJUAQQQA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 17:30 WIB SIVASSPOR VS KARAGUMRUK TURKEY LIG 1 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JUJUJUAQQA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 17:30 WIB KECIORENGUCU VS MARDIN 1969 TURKEY LIG 1 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JUJUJUAQA.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB CLB CENTRAL COAST VS CLB BRISBANE ROAR COLATV
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB GWANGJU FC VS SEOUL E LAND FC COLATV
-https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB ANYANG KGC VS GOYANG CARROT JUMPERS COLATV
-https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB CAIRNS TAIPANS VS BRISBANE BULLETS COLATV
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB GAMBA OSAKA VS TOKYO VERDY COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:40 WIB MELBOURNE VICTORY VS NEWCASTLE JETS COLATV
+https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB CLB MADURA UNITED VS ADHYAKSA FC BANTEN COLATV
+https://live05.wecile.app/live/75915087.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB PERTH NÁ»¯ VS MELBOURNE CITY NÁ»¯ COLATV
 https://live05.wecile.app/live/18812304.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 14:30 WIB SEOUL SAMSUNG THUNDERS VS WONJU DONGBU PROMY COLATV
-https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB MELBOURNE TIGERS VS TASMANIA JACKNGÆ°Á»I NHÁº£Y COLATV
+https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 17:30 WIB ERZURUM BB VS KASIMPASA COLATV
+https://live05.wecile.app/live/33860426.m3u8
