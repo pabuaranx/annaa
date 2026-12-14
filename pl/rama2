@@ -2,13 +2,6 @@
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",00:30 WIB ATALANTA VS GENOA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB FC VOLENDAM VS EINDHOVEN FC DUTCH EERSTE DIVISIE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -83,6 +76,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://hdl4.hzzdkj.cn/live/54462271.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB HULL CITY VS TOTTENHAM --- CH 3 ENG HD ENGLISH PREMIER LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://hdl3.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/wguqdGQzZ5Ic8Ful%2F0Uivcj4aeZZvP8A%2FCGy5F8JldTpzG0fT%2FEdi7zXjDUe3%2Blrmz%2B%2BVY9ep704%2B1XSfND6G0OzKsAQgBav%2FNu7lmwDNpQ%3D.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO SPANISH LA LIGA SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -90,6 +87,37 @@ http://193.47.62.59/hls/ycccaaaaqqq.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO SPANISH LA LIGA SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://hdl4.hzzdkj.cn/live/89148898.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB HULL CITY VS TOTTENHAM HOTSPUR FOOTBALL SKY SPORT PL - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB HULL CITY VS TOTTENHAM HOTSPUR FOOTBALL HD SERVER
+https://hdl4.hzzdkj.cn/live/54462271.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5c6f028f926042c7e2b1bf941617a77f:f0c9ba7e229545e8faf12eb2152f5a67
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/byyqyqnkya/out/v1/f9c3724fdc27439f8900e23847d36237/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL FANCODE - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL HD SERVER
 https://hdl4.hzzdkj.cn/live/89148898.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB HULL CITY VS TOTTENHAM HOTSPUR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -102,20 +130,56 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-# ===== SOURCE 3 =====
-#PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:01:32 AM 15-12-2026
-#TELEGRAM:https://t.me/livesportsplay
-#OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:4
-#UPCOMING_COUNT:0
-#EXTINF:-1 tvg-id="B0HGNRPLRV" tvg-name="ATALANTA VS. GENOA" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",ATALANTA VS. GENOA  PRIME SPORTS
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL D SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL SPORTDIGITAL FUSSBALL
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL BEIN SPORTS - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL BEIN SPANISH - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",JUVENTUS VS. MONZA  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+# ===== SOURCE 3 =====
+#PLAYLIST:Prime Video Free Sports
+#LAST_UPDATE:03:02 AM 15-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:4
+#UPCOMING_COUNT:0
+#EXTINF:-1 tvg-id="B0HT8GY8XZ" tvg-name="JUVENTUS VS. MONZA" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",JUVENTUS VS. MONZA  PRIME SPORTS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 # ===== SOURCE 5 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB HULL CITY VS TOTTENHAM HOTSPUR FOOTBALL SKY SPORT PL - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB HULL CITY VS TOTTENHAM HOTSPUR FOOTBALL HD SERVER
+https://hdl4.hzzdkj.cn/live/54462271.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB JUVENTUS VS MONZA FOOTBALL DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -145,6 +209,51 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xfykd4i8ls/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB JUVENTUS VS MONZA FOOTBALL HD SERVER
 https://hdl4.hzzdkj.cn/live/97291238.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5c6f028f926042c7e2b1bf941617a77f:f0c9ba7e229545e8faf12eb2152f5a67
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/byyqyqnkya/out/v1/f9c3724fdc27439f8900e23847d36237/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL FANCODE - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB ESPANYOL VS CELTA VIGO FOOTBALL HD SERVER
+https://hdl4.hzzdkj.cn/live/89148898.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL D SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL SPORTDIGITAL FUSSBALL
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL BEIN SPORTS - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB BENFICA VS SPORTING BRAGA FOOTBALL BEIN SPANISH - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB CD ELDENSE VS FC ANDORRA FOOTBALL DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -164,10 +273,22 @@ https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mp
 #UPCOMING_COUNT:17
 # ===== SOURCE 10 =====
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:45 WIB CHAVES VS FC PORTO B PORTUGAL LIGA 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.59/hls/ycccaaaaqqqqq.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB BENFICA VS SPORTING BRAGA PORTUGAL PRIMEIRA LIGA FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.59/hls/ycccaaaaqqqq.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB HULL CITY VS TOTTENHAM ENGLISH PREMIER LEAGUE SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://hdl4.hzzdkj.cn/live/54462271.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB HULL CITY VS TOTTENHAM --- CH 3 ENG HD ENGLISH PREMIER LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://hdl3.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/wguqdGQzZ5Ic8Ful%2F0Uivcj4aeZZvP8A%2FCGy5F8JldTpzG0fT%2FEdi7zXjDUe3%2Blrmz%2B%2BVY9ep704%2B1XSfND6G0OzKsAQgBav%2FNu7lmwDNpQ%3D.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB ESPANYOL VS CELTA VIGO SPANISH LA LIGA SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -220,38 +341,10 @@ http://193.47.62.59/hls/yccc.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/PRRRAAAQQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB AL AHLY VS ASYUT PETROLEUM EGYPT PREMIER LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/PRRR.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB PYRAMIDS VS NATIONAL BANK EGYPT EGYPT PREMIER LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/PRRRA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB PIAST GLIWICE VS ZAGLEBIE POLAND EKSTRAKLASA FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/PRRRAAAQQ.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB NORDSJAELLAND VS LYNGBY DENMARK CUP FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/PRRRAAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB TEPLICE VS SPARTA PRAGUE CZECH CHANCE LIGA FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/PRRRAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB HAPOEL HAIFA VS H BEER SHEVA ISRAEL LIGAT HA'AL FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/PRRRAAAQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB BEITAR JERUSALEM VS HAPOEL TEL AVIV ISRAEL LIGAT HA'AL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/PRRRAAAQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB BENFICA B VS VIZELA PORTUGAL LIGA 2 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/PRRRAAAQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",SNOOKER SCOTTISH OPEN --- TABLE 1 SNOOKER --:-- FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -268,28 +361,16 @@ http://193.47.62.41/hls/D333A.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D333.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 03:15 WIB BENFICA VS SPORTING BRAGA PORTUGAL PRIMEIRA LIGA FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/ycccaaaaqqqq.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB CLB HULL CITY VS CÃ¢U LÁº¡C BÁ» TOTTENHAM HOTSPUR COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB CLB HULL CITY VS TOTTENHAM HOTSPUR COLATV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB CLB ESPANYOL VS CELTA VIGO COLATV
 https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB JUVENTUS F.C. VS A.C. MONZA COLATV
 https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB PYRAMIDS VS NBE SC COLATV
-https://live05.wecile.app/live/78905744.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB AL AHLY VS ASYUT PETROLEUM COLATV
-https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB NORDSJAELLAND VS LYNGBY COLATV
-https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB CLB PIAST GLIWICE VS ZAGLEBIE LUBIN COLATV
-https://live05.wecile.app/live/16226575.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB TEPLICE VS SPARTA COLATV
-https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB ELDENSE VS ANDORRA COLATV
 https://live05.wecile.app/live/97885009.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB SOCHAUX VS MONTPELLIER HSC COLATV
 https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB BENFICA VS BRAGA COLATV
+https://live05.wecile.app/live/99121525.m3u8
