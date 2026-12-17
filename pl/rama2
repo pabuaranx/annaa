@@ -2,8 +2,6 @@
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",16:35 WIB VICTORINA HIMEJI VS GUNMA GREENWINGSVOLLYBRE
-https://hugh.cdn.rumble.cloud/live/d5a20b4d/live-hls/ixzr-wx64/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",18:00 WIB SHAN UTD VS PORT FC ASEAN CHAMPIONSHIP FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -37,7 +35,7 @@ https://nontonlagi.rctiplus.id/abvia/jualan/manifest.m3u8
 https://cleanstream.rctiplus.id/backup2.m3u8?auth_key=1797514348-194a93c2996c931a9998b6d55beaed1c-0-b14670736e5d81bca3d8966e96b519ae
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:06:32 PM 17-12-2026
+#LAST_UPDATE:07:32 PM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -47,7 +45,7 @@ https://cleanstream.rctiplus.id/backup2.m3u8?auth_key=1797514348-194a93c2996c931
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
 # ===== SOURCE 5 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA VS ENGLAND CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -75,11 +73,16 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
 #UPCOMING_COUNT:17
-# ===== SOURCE 7 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",16:35 WIB VICTORINA HIMEJI VS GUNMA GREENWINGSVOLLYBRE
-https://hugh.cdn.rumble.cloud/live/d5a20b4d/live-hls/ixzr-wx64/chunklist_i0_DVR.m3u8
 # ===== SOURCE 10 =====
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:00 WIB SNOOKER SCOTTISH OPEN --- TABLE 1 SNOOKER FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/D333AAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:00 WIB SNOOKER SCOTTISH OPEN --- TABLE 2 SNOOKER FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/D333AA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:45 WIB DARTS PDC WORLD CHAMPIONSHIP DARTS FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -140,34 +143,20 @@ http://193.47.62.44/hls/KKKK.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/KKKKA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 20:00 WIB SNOOKER SCOTTISH OPEN --- TABLE 1 SNOOKER FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 21:00 WIB BENGALURU FC VS EAST BENGAL INDIA ISL LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/D333AAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 20:00 WIB SNOOKER SCOTTISH OPEN --- TABLE 2 SNOOKER FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/D333AA.m3u8
+http://193.47.62.59/hls/VEEEQQQQ.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:15 WIB CONG AN HA NOI FC VS CLB XM HAI PHONG COLATV
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB HÁ»NG LÄ©NH HÃ  TÄ©NH VS PHU DONG NINH BINH COLATV
-https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB SHAN UNITED VS PORT FC COLATV
-https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB CLB PERSIB BANDUNG VS CLB JOHOR DARUL TAKZIM COLATV
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB VIKINGUR REYKJAVIK NÁ»¯ VS LION CITY COLATV
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB MUMBAI CITY VS MOHUN BAGAN COLATV
-https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB DEWA UNITED FC VS ADHYAKSA FC BANTEN COLATV
 https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB TORINO U19 VS THANH NIÃªN LAZIO COLATV
-https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB SABAH FC VS SUMGAYIT FK COLATV
-https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB FUJIAN XUNXING VS BEIJING KONGGU COLATV
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB GUANGDONG SOUTHERN TIGERS VS ZHEJIANG CHOUZHOU COLATV
-https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:00 WIB BENGALURU VS EAST BENGAL COLATV
+https://live05.wecile.app/live/14830711.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:00 WIB MARDIN BB VS CLB SARIYER COLATV
+https://live05.wecile.app/live/33860426.m3u8
