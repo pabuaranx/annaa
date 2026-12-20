@@ -1,15 +1,16 @@
 name: Update Pl Rama2
 
 on:
+  workflow_dispatch: # Ini WAJIB, biar bisa ditembak dari cron-job.org
   schedule:
-    # Jalan otomatis tiap 15 menit
-    - cron: '*/25 * * * *'
-  workflow_dispatch: # Biar bisa di-run manual dari tombol Run workflow
-  push:
-    branches: [ main ]
+    - cron: '*/25 * * * *' # Cadangan aja, kalau cron-job.org mati, GitHub tetep jalan
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-rama2
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -17,6 +18,9 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -33,6 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
           git add pl/rama2
-          git diff --cached --quiet || git commit -m "Update playlist rama2 otomatis"
-          git push
+          git diff --cached --quiet && echo "Tidak ada perubahan, skip push" || git commit -m "Update pl rama2 otomatis"
+          git push || echo "Gagal push, mungkin tidak ada perubahan"
