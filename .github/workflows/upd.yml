@@ -1,9 +1,9 @@
 name: Update Pl Rama2
 
 on:
-  workflow_dispatch: # Ini WAJIB, biar bisa ditembak dari cron-job.org
-  schedule:
-    - cron: '*/15 * * * *' # Cadangan aja, kalau cron-job.org mati, GitHub tetep jalan
+  workflow_dispatch: # Cuma bisa di-run manual & ditembak cron-job.org
+  # schedule: # INI DIMATIIN DULU, BIAR GAK BENTROK
+  #   - cron: '*/15 * * * *'
 
 permissions:
   contents: write
