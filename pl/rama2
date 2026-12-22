@@ -3,17 +3,23 @@
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:05:02 PM 22-12-2026
+#LAST_UPDATE:05:32 PM 22-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
+#LIVE_COUNT:3
 #UPCOMING_COUNT:0
+#EXTINF:-1 tvg-id="B0HTBBWWL1" tvg-name="SOUTH AFRICA WOMEN VS. INDIA WOMEN" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",SOUTH AFRICA WOMEN VS. INDIA WOMEN  PRIME SPORTS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSW5QJZ8" tvg-name="BIG BASH LEAGUE 2026-27 - 9TH MATCH - SYDNEY SIXERS VS MELBOURNE RENEGADES" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",BIG BASH LEAGUE 2026-27 - 9TH MATCH - SYDNEY SIXERS VS MELBOURNE RENEGADES  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
 # ===== SOURCE 5 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB SYDNEY SIXERS VS MELBOURNE RENEGADES CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -88,9 +94,9 @@ https://live05.wecile.app/live/88508431.m3u8
 https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB KONYASPOR VS UMRANIYESPOR COLATV
 https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 18:35 WIB BEIJING SHOUGANG VS JIANGSU KENDIYA COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB BEIJING SHOUGANG VS JIANGSU KENDIYA COLATV
 https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 18:35 WIB JIUTAI RURAL COMMERCIAL BANK VS SHANDONG HI-SPEED COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB JIUTAI RURAL COMMERCIAL BANK VS SHANDONG HI-SPEED COLATV
 https://live05.wecile.app/live/56998120.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 19:00 WIB PERSIJAP JEPARA VS PERSIJA JAKARTA COLATV
 https://live05.wecile.app/live/79665343.m3u8
