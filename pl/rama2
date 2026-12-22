@@ -24,10 +24,14 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:45 WIB MANSFIELD VS LEYTON ORIENT ENGLISH LEAGUE ONE FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:45 WIB MANSFIELD VS LEYTON ORIENT ENGLISH LEAGUE ONE SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/AJJJAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:45 WIB MANSFIELD VS LEYTON ORIENT ENGLISH LEAGUE ONE SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4562465_gqzm.m3u8?auth_key=1797972229-0-0-88befc09f91575f2d8cf2f7de56b2dae&token=6b1bd1eae77fe28a&device=4&platform=rrty
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
 #LAST_UPDATE:01:32 AM 23-12-2026
@@ -105,10 +109,18 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 #UPCOMING_COUNT:17
 # ===== SOURCE 10 =====
 # ===== SOURCE 15 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:45 WIB MANSFIELD VS LEYTON ORIENT ENGLISH LEAGUE ONE FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB INTER MILAN VS LAZIO COPPA ITALIA SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://pullal-ibo.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=1798314823-0-0-a0d4fac8ff8397d4722902b27b32e647
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:45 WIB MANSFIELD VS LEYTON ORIENT ENGLISH LEAGUE ONE SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/AJJJAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:45 WIB MANSFIELD VS LEYTON ORIENT ENGLISH LEAGUE ONE SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://pullal-ibo.njyg56.com/live/sd-6MweZzfVyHKrCAaJES.m3u8?auth_key=1798314823-0-0-f67c2253ad1125be5a53d4e1905b40a4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB VIRTUS BOLOGNA VS REAL MADRID BASKETBALL EUROLEAGUE SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -121,6 +133,10 @@ https://pullal-ibo.njyg56.com/live/sd-6wXrniwkSwxVLED48v.m3u8?auth_key=179831328
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/EEEEAAAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB MIAMI VS DELAWARE FIGHTIN NCAA AMERICAN FOOTBALL FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/sssssa.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB BAYERN MUNCHEN VS OLYMPIACOS BASKETBALL EUROLEAGUE SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -201,10 +217,6 @@ http://193.47.62.50/hls/QYYY.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/FTTTAAAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",00:00 WIB BESIKTAS VS FENERBAHCE BASKETBALL EUROLEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/GIII.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",00:00 WIB ALPINE SKIING WORLD CUP ALPINE SKIING FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -218,7 +230,7 @@ http://193.47.62.41/hls/EEEEA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/EEEE.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 03:00 WIB INTER MILAN VS S.S. LAZIO COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB INTER MILAN VS S.S. LAZIO COLATV
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:45 WIB BRAGA VS CLB VISEU COLATV
 https://live05.wecile.app/live/97885009.m3u8
