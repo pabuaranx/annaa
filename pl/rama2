@@ -178,8 +178,6 @@ http://193.47.62.41/hls/FTTTAAAA.m3u8
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:00 WIB GOA VS MOHUN BAGAN COLATV
 https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB CLB ESPERANCE TUNIS VS ZARZIS COLATV
-https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:10 WIB DHOFAR VS BAHLA COLATV
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB FELGUEIRAS U23 VS CLB U23 SPORTING LISBON SAD COLATV
@@ -200,9 +198,13 @@ https://live05.wecile.app/live/07428422.m3u8
 https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB FAMALICAO U23 VS HÁ»C VIÁ»N VISEU U23 COLATV
 https://live05.wecile.app/live/75915087.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB SANTA CLARA U23 VS CLB U23 RIO AVE COLATV
+https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB CLB ABO QAIR SEMADS VS CLB WADI DEGLA COLATV
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:10 WIB AL-MSNAA VS AL SEEB COLATV
 https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:25 WIB CLB AL RABEEA JEDDAH VS AL ANWAR SA COLATV
+https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:30 WIB BASAKSEHIR VS BURSASPOR COLATV
 https://live05.wecile.app/live/79665343.m3u8
