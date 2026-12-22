@@ -141,10 +141,6 @@ http://193.47.62.41/hls/FTTTAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/FTTTA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",17:00 WIB GIA LAI VS HONG LINH HA TINH VIETNAM V LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/FTTT.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:15 WIB SYDNEY SIXERS VS MELBOURNE RENEGADES CRICKET BBL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -166,7 +162,7 @@ https://live05.wecile.app/live/07808742.m3u8
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB KASIMPASA VS YESILYURT BELEDIYESPOR COLATV
 https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:00 WIB GOA VS MOHUN BAGAN COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:00 WIB GOA VS MOHUN BAGAN COLATV
 https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:00 WIB SANTA CLARA U23 VS CLB U23 RIO AVE COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:00 WIB SANTA CLARA U23 VS CLB U23 RIO AVE COLATV
 https://live05.wecile.app/live/49572724.m3u8
