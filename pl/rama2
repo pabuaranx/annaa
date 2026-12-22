@@ -16,29 +16,29 @@ http://193.47.62.41/hls/JEEEA.m3u8
 http://193.47.62.41/hls/JEEE.m3u8
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:07:02 PM 22-12-2026
+#LAST_UPDATE:07:32 PM 22-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:4
 #UPCOMING_COUNT:0
-#EXTINF:-1 tvg-id="B0HV3RVK4T" tvg-name="SOUTH AFRICA VS. INDIA" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",SOUTH AFRICA VS. INDIA  PRIME SPORTS
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-id="B0HTBBWWL1" tvg-name="SOUTH AFRICA WOMEN VS. INDIA WOMEN" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",SOUTH AFRICA WOMEN VS. INDIA WOMEN  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
+#EXTINF:-1 tvg-id="B0HV3RVK4T" tvg-name="SOUTH AFRICA VS. INDIA" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",SOUTH AFRICA VS. INDIA  PRIME SPORTS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 #EXTINF:-1 tvg-id="B0HTSJDMR1" tvg-name="SRI LANKA TOUR OF INDIA 2026 - 1ST T20I - INDIA VS SRI LANKA" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",SRI LANKA TOUR OF INDIA 2026 - 1ST T20I - INDIA VS SRI LANKA  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd
 # ===== SOURCE 5 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB SOUTH AFRICA WOMEN VS INDIA WOMEN CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -54,6 +54,52 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET WILLOW - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET WILLOW - ALT
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET TNT SPORTS - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET HOTSTAR HIN - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET HOTSTAR ENG - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET HOTSTAR TAM - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?|cookie=hdntl=exp=1797432817~acl=%2f*~hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET HOTSTAR TEL - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET HOTSTAR KAN - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
 # ===== SOURCE 6 =====
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:03:32 PM 16-10-2026
@@ -112,8 +158,6 @@ https://live05.wecile.app/live/79665343.m3u8
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB BEIJING SHOUGANG VS JIANGSU KENDIYA COLATV
 https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB JIUTAI RURAL COMMERCIAL BANK VS SHANDONG HI-SPEED COLATV
-https://live05.wecile.app/live/56998120.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:15 WIB AL ZULFI VS AL-OKHDOOD COLATV
 https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:15 WIB AL-RAED VS AL JNDAL COLATV
@@ -122,5 +166,9 @@ https://live05.wecile.app/live/16226575.m3u8
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:10 WIB DHOFAR VS BAHLA COLATV
 https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 20:30 WIB KASIMPASA VS YESILYURT BELEDIYESPOR COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB KASIMPASA VS YESILYURT BELEDIYESPOR COLATV
 https://live05.wecile.app/live/59444581.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:00 WIB GOA VS MOHUN BAGAN COLATV
+https://live05.wecile.app/live/14830711.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:00 WIB SANTA CLARA U23 VS CLB U23 RIO AVE COLATV
+https://live05.wecile.app/live/49572724.m3u8
