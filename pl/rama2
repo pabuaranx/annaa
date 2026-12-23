@@ -96,8 +96,6 @@ http://193.47.62.55/hls/DPPPAAA.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:00 WIB FATIH KARAGUMRUK VS RIZESPOR COLATV
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:20 WIB AL NAJMA VS AL-SAQER COLATV
-https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:25 WIB AL JABALAIN VS AL-ADALAH COLATV
 https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB CLB KF LACI VS SKENDERBEU COLATV
@@ -114,3 +112,9 @@ https://live05.wecile.app/live/33860426.m3u8
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:35 WIB HAJER VS DHAMK COLATV
 https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB KIFISIAS VS KALAMATA COLATV
+https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB EL MASRY VS EL GOUNA COLATV
+https://live05.wecile.app/live/14830711.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB OFI CRETE VS ASTERAS TRIPOLIS COLATV
+https://live05.wecile.app/live/75915087.m3u8
