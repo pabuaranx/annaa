@@ -3,17 +3,17 @@
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:09:32 PM 24-12-2026
+#LAST_UPDATE:10:02 PM 24-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
+#LIVE_COUNT:3
 #UPCOMING_COUNT:0
 #EXTINF:-1 tvg-id="B0HVPMM585" tvg-name="INDIA VS. SRI LANKA" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",INDIA VS. SRI LANKA  PRIME SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
 # ===== SOURCE 5 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB INDIA VS SRI LANKA CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -61,8 +61,6 @@ https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c47783
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
 https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB D3 T20 TROPHY CRICKET T SPORTS - AQ
-http://103.209.196.22:84/feed1001/index.m3u8
 # ===== SOURCE 6 =====
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:03:32 PM 16-10-2026
@@ -103,8 +101,6 @@ http://193.47.62.44/hls/LLLL.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:35 WIB AL SHARJAH VS AL AIN COLATV
 https://live05.wecile.app/live/08552895.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:00 WIB GOZTEPE VS CLB CORUM BELEDIYESPOR COLATV
-https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:25 WIB KHAITAN VS AL TADAMON COLATV
 https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB AL ITTIHAD ALEXANDRIA VS ZED FC COLATV
@@ -113,12 +109,10 @@ https://live05.wecile.app/live/07428422.m3u8
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:30 WIB KARBALAA VS DIALA COLATV
 https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 23:00 WIB CLB TRABZONSPOR VS SEBAT GENCLIKSPOR COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB CLB TRABZONSPOR VS SEBAT GENCLIKSPOR COLATV
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 23:05 WIB AL KUWAIT VS AL-FAHAHEEL COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:05 WIB AL KUWAIT VS AL-FAHAHEEL COLATV
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB LIAONING BENGANG VS TIANJIN PIONEERS COLATV
-https://live05.wecile.app/live/56998120.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB GHAZ AL SHAMAL VS AL NAFT COLATV
 https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:50 WIB CLB AL ARABI VS FC ANH HÃ¹NG VÃ¹NG VÁ»NH COLATV
@@ -127,5 +121,7 @@ https://live05.wecile.app/live/75915087.m3u8
 https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB AL ZAWRAA VS AL KARMA COLATV
 https://live05.wecile.app/live/99121525.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:00 WIB AL RAMTHA VS AL WEHDAT COLATV
+https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB MANAMA CLUB VS AL NAJMA COLATV
 https://live05.wecile.app/live/88508431.m3u8
