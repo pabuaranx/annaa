@@ -245,25 +245,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/66apoltmxx/out/v1
 #LIVE_COUNT:0
 #UPCOMING_COUNT:0
 # ===== SOURCE 5 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA VS ENGLAND CRICKET WILLOW - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA VS ENGLAND CRICKET WILLOW - ALT
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA VS ENGLAND CRICKET FANCODE - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA VS ENGLAND CRICKET SKY CRICKET - AQ
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB D3 T20 TROPHY CRICKET T SPORTS - AQ
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB D3 T20 TROPHY CRICKET T SPORTS - LQ
@@ -321,7 +302,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/66apoltmxx/out/v1
 # ===== SOURCE 7 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",22:00 WIB MACERATA VS SAN GIOVANNI - LEGA VOLLEY FEMMINILEVOLLYBRE
 IiD6JZxV1R4
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[BELUM MULAI] 23:00 WIB CONEGLIANO VS TALMASSONS - LEGA VOLLEY FEMMINILEVOLLYBRE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",23:00 WIB CONEGLIANO VS TALMASSONS - LEGA VOLLEY FEMMINILEVOLLYBRE
 zJ1TzTnKO8k
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[BELUM MULAI] 00:00 WIB NOVARA VS MILANO - LEGA VOLLEY FEMMINILEVOLLYBRE
 D3-EaDaG-KY
@@ -351,10 +332,6 @@ https://apxvf0ws91.yarncdn.live/live/sd-6Mxjot1sVq2eQFLaak/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjot1sVnqAXmWfRr/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB AL-FAISALY AMMAN VS AL-BAQAA JORDAN PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjot1sqENg1tKo7n/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:00 WIB NAFT MISSAN VS AL GHARRAF IRAQ STARS LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzYpMVZQUbfv/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:30 WIB NEWROZ SC(IRQ) VS AL KARKH IRAQ STARS LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPTToauREnU/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB CELTIC FC VS MOTHERWELL F.C. SCOTTISH PREMIERSHIP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1uKaCnczPy5WY/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB DUNDEE F.C. VS ST MIRREN F.C. SCOTTISH PREMIERSHIP KICKLIVE
@@ -407,6 +384,8 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGmJ3w5FHFgL/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGkoUgm1YLgg/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB OLDHAM ATHLETIC VS YORK CITY ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGbQPWv2f4eL/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB ROTHERHAM UNITED VS ROCHDALE ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGbNC33Yq9VS/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB SALFORD CITY VS GRIMSBY TOWN ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGbUnUezJtx8/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB SHREWSBURY TOWN VS SWINDON TOWN ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
@@ -437,10 +416,14 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweZwSiWvcP16NGxQ/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwSiWS38grdMxk/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB WOLVERHAMPTON WANDERERS VS SWANSEA CITY ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwSiWPqepNoSor/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:30 WIB NEWROZ SC(IRQ) VS AL KARKH IRAQ STARS LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPTToauREnU/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:30 WIB AL-SHAMAL SPORTS CLUB VS AL-WAKRAH SPORTS CLUB QATARI STARS CUP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjZfciU33jDUCygc/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:30 WIB MACCABI HAIFA VS HAPOEL RAANANA ISRAEL CUP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVGahRHkSZTbTe/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:45 WIB SOHAR SC VS AL NAHDA SC OMAN SULTAN CUP KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxjp3n8FWtTqZoxZN/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",22:00 WIB TOTTENHAM VS BOURNEMOUTH ENGLISH PREMIER LEAGUE SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -684,4 +667,4 @@ https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB CELTIC VS CLB MOTHERWELL COLATV
 https://live05.wecile.app/live/87547578.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 23:15 WIB AVELLINO VS CLB JUVE STABIA COLATV
-https://live05.wecile.app/live/14707124.m3u8
+https://live05.wecile.app/live/99121525.m3u8
