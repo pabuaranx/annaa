@@ -71,13 +71,17 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 J8OLZnGIjOM
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB NEWCASTLE UNITED VS MANCHESTER CITY ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj3HtWpKkmiBi/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB NEWCASTLE UNITED VS MANCHESTER CITY ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj3HtWpKkmiBi/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB CODM MEKNES VS MAGHREB FEZ THE BOTOLA PRO KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1pHiSfwo4Swrx/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT",TIDAK ADA PERTANDINGAN - TANPA M3U8
+tanpa m3u8
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",05:00 WIB UTAH JAZZ VS INDIANA PACERS NBA BASKETBALL SERVER 1 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/CZZZAAQQAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",05:00 WIB UTAH JAZZ VS INDIANA PACERS NBA BASKETBALL SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4c929429-a3ba-4b52-9b5d-5c6184e64973/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:30 WIB ATLANTA HAWKS VS CHARLOTTE HORNETS NBA BASKETBALL SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -118,18 +122,14 @@ http://193.47.62.41/hls/CZZZAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/LMMM.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 05:00 WIB UTAH JAZZ VS INDIANA PACERS NBA BASKETBALL SERVER 1 FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 05:30 WIB CENTRAL MICHIGAN VS MARSHALL NCAA AMERICAN FOOTBALL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/CZZZAAQQAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 05:00 WIB UTAH JAZZ VS INDIANA PACERS NBA BASKETBALL SERVER 2 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4c929429-a3ba-4b52-9b5d-5c6184e64973/master.m3u8
+http://193.47.62.41/hls/CZZZAA.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB NEWCASTLE UNITED VS MANCHESTER CITY COLATV
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:30 WIB ATLANTA HAWKS VS CHARLOTTE HORNETS COLATV
 https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 05:00 WIB UTAH JAZZ VS INDIANA PACERS COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",05:00 WIB UTAH JAZZ VS INDIANA PACERS COLATV
 https://live05.wecile.app/live/19919577.m3u8
