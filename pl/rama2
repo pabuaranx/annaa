@@ -2,10 +2,6 @@
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:00 WIB GARUDAYAKSA FC VS ISENMULANG KALTENG INDONESIAN SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkGQbMv1vcG/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:00 WIB PERSATUAN SEPAKBOLA INDONESIA JEPARA VS PERSATUAN SEPAKBOLA MAKASSAR INDONESIAN SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkED7VSC1TN/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:00 WIB PSS SLEMAN VS PERSATUAN SEPAKBOLA INDONESIA JAKARTA INDONESIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkLoZ6sfkv4/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:00 WIB PSS SLEMAN VS PERSIJA JAKARTA INDONESIA LIGA 1 FAWA
@@ -29,7 +25,7 @@ https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB ASTON VILLA VS LEEDS UNITED ENGLISH PREMIER LEAGUE SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798295239-0-0-ab8ca8d32aaa6558d53c0eed8ef32340&token=413e453c014528c1&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798296537-0-0-7f4e65827d7901eb0f089b825a55567a&token=b026ced1aa0a24e4&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB SHEFFIELD UTD VS MIDDLESBROUGH ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -37,7 +33,7 @@ http://193.47.62.41/hls/F111AAAAQQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB SHEFFIELD UTD VS MIDDLESBROUGH ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798295239-0-0-269242b328db7e6007c9bb18ab848262&token=c71736c125acca9b&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798296417-0-0-98b299849537b5637a8e878725a41952&token=43b621c413bc32f9&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB BOLTON VS BURNLEY ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -45,7 +41,7 @@ http://193.47.62.41/hls/F111AAAAQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB BOLTON VS BURNLEY ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798295239-0-0-f57281e177ddf6cf132b752a3156ba22&token=65bcbf7e8bf72ff2&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798296443-0-0-883a66e3d2a18798f98c515b6ba426cb&token=e60adac83fd88fae&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB ASTON VILLA VS LEEDS UNITED FOOTBALL TNT SPORTS - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -160,10 +156,6 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGdoi2H3P2NC/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB ASTON VILLA VS LEEDS UNITED ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGdoi2H3P2NC/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB GARUDAYAKSA FC VS ISENMULANG KALTENG INDONESIAN SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkGQbMv1vcG/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB PERSATUAN SEPAKBOLA INDONESIA JEPARA VS PERSATUAN SEPAKBOLA MAKASSAR INDONESIAN SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkED7VSC1TN/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB PSS SLEMAN VS PERSATUAN SEPAKBOLA INDONESIA JAKARTA INDONESIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkLoZ6sfkv4/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB PORT FC VS UTHAI THANI FOREST THAI LEAGUE 1 KICKLIVE
@@ -202,7 +194,7 @@ http://193.47.62.41/hls/G777.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB ASTON VILLA VS LEEDS UNITED ENGLISH PREMIER LEAGUE SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798295239-0-0-ab8ca8d32aaa6558d53c0eed8ef32340&token=413e453c014528c1&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798296537-0-0-7f4e65827d7901eb0f089b825a55567a&token=b026ced1aa0a24e4&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB SHEFFIELD UTD VS MIDDLESBROUGH ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -210,7 +202,7 @@ http://193.47.62.41/hls/F111AAAAQQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB SHEFFIELD UTD VS MIDDLESBROUGH ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798295239-0-0-269242b328db7e6007c9bb18ab848262&token=c71736c125acca9b&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798296417-0-0-98b299849537b5637a8e878725a41952&token=43b621c413bc32f9&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB BOLTON VS BURNLEY ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -218,7 +210,7 @@ http://193.47.62.41/hls/F111AAAAQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB BOLTON VS BURNLEY ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798295239-0-0-f57281e177ddf6cf132b752a3156ba22&token=65bcbf7e8bf72ff2&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798296443-0-0-883a66e3d2a18798f98c515b6ba426cb&token=e60adac83fd88fae&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB CLUB BRUGGE KV VS CHARLEROI BELGIUM PRO LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
