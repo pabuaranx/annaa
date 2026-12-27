@@ -58,8 +58,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://hugh.cdn.rumble.cloud/live/d5a20b4d/live-hls/kq43-ftry/chunklist_i0_DVR.m3u8
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:00 WIB GUANGDONG U18 VS JIANGSU U18 NATIONAL YOUTH MEN'S FOOTBALL GAMES KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5QM1gQrqGBzzL/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:10 WIB KASHIWA REYSOL VS GAMBA OSAKA JAPANESE EMPEROR'S CUP SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgaubBA2VyJ63sXn/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:10 WIB KASHIWA REYSOL VS GAMBA OSAKA JAPANESE EMPEROR'S CUP SERVER 2 KICKLIVE
@@ -115,8 +113,6 @@ https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:00 WIB ILLAWARRA HAWKS VS NEW ZEALAND BREAKERS COLATV
 https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:15 WIB MELBOURNE CITY NÁ»¯ VS SYDNEY NÁ»¯ COLATV
-https://live05.wecile.app/live/49572724.m3u8
+https://live05.wecile.app/live/82054853.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 12:00 WIB SEOUL KNIGHTS VS MOBIS PHOEBUS COLATV
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 12:00 WIB INCHEON VS SEOUL SAMSUNG THUNDERS COLATV
-https://live05.wecile.app/live/82054853.m3u8
