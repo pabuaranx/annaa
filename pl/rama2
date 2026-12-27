@@ -72,6 +72,8 @@ insertar
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkP12yMVg4x/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAN UTD WOMEN VS AYEYAWADY WOMEN MML W KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5Lev3DZif1mPN/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB NIB FC VS SULULTA KETEMA ETHIOPIAN HIGHER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5Lev7cXTcfbhA/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB ADELAIDE UNITED VS CENTRAL COAST MARINERS AUSTRALIA A-LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarNNGwqCrGD6AL8/playlist.m3u8
 # ===== SOURCE 15 =====
@@ -87,10 +89,6 @@ http://193.47.62.41/hls/FRFRFRa.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/QAQAQAAAAAa.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",14:00 WIB MELBOURNE CITY VS AUCKLAND FC AUSTRALIA A-LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/QAQAQAAAA.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB CLB ADELAIDE UNITED VS CLB CENTRAL COAST COLATV
 https://live05.wecile.app/live/14830711.m3u8
