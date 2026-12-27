@@ -74,10 +74,6 @@ insertar
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5MQuaifdTDSD6/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:10 WIB BHAYANGKARA PRESISI INDONESIA FC VS PERSATUAN SEPAK BOLA INDONESIA KEDIRI INDONESIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkP12yMVg4x/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB HUBEI U18 VS SHANGHAI U18 NATIONAL YOUTH MEN'S FOOTBALL GAMES KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5Lg5VYtvdZ2RE/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT",14:30 WIB DING'AN TEAM VS QIONGZHONG TEAM HAINAN FOOTBALL CITY LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWnCRnqEe3y1Xv/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAN UTD WOMEN VS AYEYAWADY WOMEN MML W KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5Lev3DZif1mPN/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB ADELAIDE UNITED VS CENTRAL COAST MARINERS AUSTRALIA A-LEAGUE KICKLIVE
@@ -102,7 +98,7 @@ http://193.47.62.44/hls/QAQAQAAAA.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB CLB ADELAIDE UNITED VS CLB CENTRAL COAST COLATV
 https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:15 WIB BHAYANGKARA SOLO VS CLB PERSIK KEDIRI COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:10 WIB BHAYANGKARA SOLO VS CLB PERSIK KEDIRI COLATV
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:30 WIB LG SAKERS VS GOYANG CARROT JUMPERS COLATV
 https://live05.wecile.app/live/19919577.m3u8
