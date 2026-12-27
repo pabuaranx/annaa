@@ -2,8 +2,6 @@
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:00 WIB PERSIKAD DEPOK VS BEKASI CITY INDONESIAN WOMEN'S LIGA 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5MQuaifdTDSD6/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",16:10 WIB BHAYANGKARA PRESISI INDONESIA FC VS PERSATUAN SEPAK BOLA INDONESIA KEDIRI INDONESIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkP12yMVg4x/playlist.m3u8
 # ===== SOURCE 3 =====
@@ -70,8 +68,6 @@ insertar
 insertar
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB PERSIKAD DEPOK (W) VS BEKASI CITY (W) INDONESIAN WOMEN'S LIGA 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5MQuaifdTDSD6/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:10 WIB BHAYANGKARA PRESISI INDONESIA FC VS PERSATUAN SEPAK BOLA INDONESIA KEDIRI INDONESIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkP12yMVg4x/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAN UTD WOMEN VS AYEYAWADY WOMEN MML W KICKLIVE
@@ -100,7 +96,5 @@ http://193.47.62.44/hls/QAQAQAAAA.m3u8
 https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:10 WIB BHAYANGKARA SOLO VS CLB PERSIK KEDIRI COLATV
 https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:30 WIB LG SAKERS VS GOYANG CARROT JUMPERS COLATV
-https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SYDNEY FC VS CLB MACARTHUR COLATV
 https://live05.wecile.app/live/59444581.m3u8
