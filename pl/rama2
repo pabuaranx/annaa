@@ -2,14 +2,6 @@
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",06:00 WIB BROOKLYN NETS VS NEW ORLEANS PELICANS NBA BASKETBALL SERVER 1 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/VRVRVR.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",06:00 WIB BROOKLYN NETS VS NEW ORLEANS PELICANS NBA BASKETBALL SERVER 2 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e834011-871c-43fd-a566-53005d529781/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",07:00 WIB ORLANDO MAGIC VS TORONTO RAPTORS NBA BASKETBALL SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -98,6 +90,10 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",07:30 WIB PERSIJA JAKARTA WOMEN VS DEWA UNITED FC (W) INDONESIAN WOMEN'S LIGA 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgajngc44uquLtV6/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:00 WIB CS CARTAGINES VS LD ALAJUELENSE COSTA RICA PRIMERA DIVISION KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxjp3obZ7k5ehY9rG/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:00 WIB YAMANASHI GAKUIN UNIVERSITY (W) VS WASEDA UNIVERSITY AFC WOMEN JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5PdriZfp4wRLL/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",08:30 WIB USA U20 VS GERMANY U20 HOCKEY WORLD CUP U20 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -172,11 +168,11 @@ http://193.47.62.41/hls/FRFRFRa.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/CZZZAA.m3u8
 # ===== SOURCE 16 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:00 WIB CARTAGINES VS ALAJUELENSE COLATV
+https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",08:00 WIB CHICAGO BULLS VS DETROIT PISTONS COLATV
 https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",07:00 WIB ORLANDO MAGIC VS TORONTO RAPTORS COLATV
 https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",08:00 WIB DALLAS MAVERICKS VS PHOENIX SUNS COLATV
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:00 WIB CARTAGINES VS ALAJUELENSE COLATV
-https://live05.wecile.app/live/59444581.m3u8
