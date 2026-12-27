@@ -58,16 +58,12 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://hugh.cdn.rumble.cloud/live/d5a20b4d/live-hls/kq43-ftry/chunklist_i0_DVR.m3u8
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:10 WIB KASHIWA REYSOL VS GAMBA OSAKA JAPANESE EMPEROR'S CUP SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxgaubBA2VyJ63sXn/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:10 WIB KASHIWA REYSOL VS GAMBA OSAKA JAPANESE EMPEROR'S CUP SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MxgaubBA2VyJ63sXn/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:15 WIB MELBOURNE CITY WOMEN VS SYDNEY FC WOMEN AUSTRALIA W-LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGg4K3PFyyazt/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB ADELAIDE UNITED WOMEN VS CENTRAL COAST MARINERS WOMEN AUSTRALIA W-LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGftx9hHUvE7S/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB KOKUSHIKAN UNIVERSITY (W) VS NIHON UNIVERSITY WOMEN JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5QNWv52Mfye6C/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB ADELAIDE UNITED WOMEN VS CENTRAL COAST MARINERS WOMEN AUSTRALIA W-LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGftx9hHUvE7S/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:05 WIB KASHIMA ANTLERS VS YOKOHAMA FC JAPANESE EMPEROR'S CUP KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgaubB9uuXgea856/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",12:50 WIB ADELAIDE W VS CENTRAL COAST MARINERS W AUSTRALIA A-LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -102,17 +98,17 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/38ae13
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/FRFRFRa.m3u8
 # ===== SOURCE 16 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB ADELAIDE NÁ»¯ VS CENTRAL COAST MARINERS WOMEN COLATV
+https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:10 WIB KASHIWA REYSOL VS GAMBA OSAKA COLATV
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:15 WIB MELBOURNE CITY NÁ»¯ VS SYDNEY NÁ»¯ COLATV
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",10:30 WIB LOS ANGELES CLIPPERS VS MEMPHIS GRIZZLIES COLATV
-https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:00 WIB ILLAWARRA HAWKS VS NEW ZEALAND BREAKERS COLATV
 https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB SEOUL KNIGHTS VS MOBIS PHOEBUS COLATV
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB ADELAIDE NÁ»¯ VS CENTRAL COAST MARINERS WOMEN COLATV
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 13:05 WIB KASHIMA ANTLERS VS YOKOHAMA FC COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB BRISBANE BULLETS VS CAIRNS TAIPANS COLATV
+https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:05 WIB KASHIMA ANTLERS VS YOKOHAMA FC COLATV
 https://live05.wecile.app/live/59444581.m3u8
