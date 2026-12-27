@@ -9,7 +9,7 @@ https://hugh.cdn.rumble.cloud/live/k9dr5xi/live-hls/cz27-0on2/chunklist_i0_DVR.m
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB CRYSTAL PALACE VS ARSENAL ENGLISH PREMIER LEAGUE SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558701_gqzm.m3u8?auth_key=1798401555-0-0-90ee18afca386a0d1a033e90aded8f54&token=25c1e4be4ea707b5&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558701_gqzm.m3u8?auth_key=1798405126-0-0-ebbd774cb7fdd89220032b1ab980ff7b&token=f8c980a2054a118d&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB CRYSTAL PALACE VS ARSENAL FOOTBALL NBC SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -26,6 +26,10 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB CRYSTAL PALACE VS ARSENAL FOOTBALL HD SERVER
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558701_gqzm.m3u8?auth_key=1798399469-0-0-3c29a8d0521b36dba459568dff50463a&token=c705cb83f7195bc0&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 03:30 WIB HOUSTON ROCKETS VS OKLAHOMA CITY THUNDER NBA BASKETBALL FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/LZZZ.m3u8
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
 #LAST_UPDATE:10:18 PM 27-12-2026
@@ -107,21 +111,31 @@ http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=LED-STADIUM
 https://hugh.cdn.rumble.cloud/live/k9dr5xi/live-hls/cz27-0on2/chunklist_i0_DVR.m3u8
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB PYRAMIDS FC VS ZAMALEK SC EGYPTIAN PREMIER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiKay1CiQqhMMAcp/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:00 WIB CRYSTAL PALACE VS ARSENAL ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2xSyJqdxaVn/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:00 WIB CRYSTAL PALACE VS ARSENAL ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2xSyJqdxaVn/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WYDAD CASABLANCA VS HASSANIA AGADIR THE BOTOLA PRO KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1pHiX4uY26nAk/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB HAPOEL TEL AVIV VS MACCABI TEL AVIV ISRAEL CUP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVGahVgiBX7RmS/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:15 WIB KV MECHELEN VS ZULTE-WAREGEM BELGIAN PRO LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQkW6Y9KCMKkHe/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB CHAPELTON VS TIVOLI GARDENS JAMAICA PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWpQigxPeb7JtY/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB HUMBLE LIONS VS PORTMORE UNITED JAMAICA PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWpQiCP9LMNPtt/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB MOUNT PLEASANT FA VS DUNBEHOLDEN FC JAMAICA PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWpQYoHyVNV7rY/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB TREASURE BEACH VS WATERHOUSE FC JAMAICA PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWpQYm6VctfChe/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:30 WIB SAMPDORIA VS HELLAS VERONA ITALIAN SERIE B KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarbSTZNAjRBazLg/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB DHJ DIFAA HASSANI JADIDI VS RENAISSANCE DE BERKANE THE BOTOLA PRO KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1pHiZGPQVvhKe/playlist.m3u8
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:05 WIB STADE TOULOUSAIN VS RC TOULONNAIS FRANCE RUGBY TOP14 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/RPPP.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB BARCELONA VS REAL MADRID BASKETBALL LIGA ACB FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/7777.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB DIFAA EL JADIDI VS BERKANE MOROCCO BOTOLA PRO FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -202,10 +216,6 @@ http://193.47.62.44/hls/RPPPAAAQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/JNNNN.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 03:05 WIB STADE TOULOUSAIN VS RC TOULONNAIS FRANCE RUGBY TOP14 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/RPPP.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 03:30 WIB SC FARENSE VS PORTIMONENSE PORTUGAL LIGA 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -223,12 +233,12 @@ http://193.47.62.44/hls/LZZZ.m3u8
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:30 WIB U.C. SAMPDORIA VS HELLAS VERONA F.C. COLATV
 https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB FELGUEIRAS VS CLB ACADEMICA COIMBRA COLATV
-https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB PYRAMIDS VS ZAMALEK COLATV
 https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:15 WIB MECHELEN VS ZULTE WAREGEM COLATV
 https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 03:30 WIB SC FARENSE VS PORTIMONENSE COLATV
+https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 03:30 WIB HOUSTON ROCKETS VS OKLAHOMA CITY THUNDER COLATV
 https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB AL AHLY VS AL ITTIHAD ALEXANDRIA COLATV
