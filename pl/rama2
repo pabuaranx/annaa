@@ -66,8 +66,6 @@ insertar
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB PERSIB BANDUNG VS PSIM YOGYAKARTA INDONESIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnjtRnf7km5J/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB CHONBURI FC VS SUKHOTHAI FC THAI LEAGUE 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MwarKAEKBgM5AKjgc/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB SISAKET UNITED VS PATTANI THAI LEAGUE 1 SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarKAEKG5Jp7yZzQ/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB SISAKET UNITED VS PATTANI THAI LEAGUE 1 SERVER 2 KICKLIVE
@@ -92,10 +90,18 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWnCRsECP1cqqi/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1uKQmVyGwFtKJ/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:15 WIB KUCHING CITY FC VS STAR CITY FOOTBALL CLUB MALAYSIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarpUTP85BUbFQdn/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB KELANTAN RED WARRIOR VS MELAKA FC MALAYSIAN SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarpVChi6JgCAymr/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB ANDERLECHT VS SINT-TRUIDENSE BELGIAN PRO LEAGUE SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQkW67y2d5Efbn/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB ANDERLECHT VS SINT-TRUIDENSE BELGIAN PRO LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQkW67y2d5Efbn/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:45 WIB DABBA AL-FUJAIRAH VS AL OROOBA(UAE) UNITED ARAB EMIRATES DIVISION 1 GROUP A KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxjJwxJV1RjsJB9bE/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:50 WIB GULF UNITED FC VS CITY CLUB UNITED ARAB EMIRATES DIVISION 1 GROUP A KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxjJwxJUyEFzpMESL/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:50 WIB AL-ITTIFAQ DUBAI VS AHLI AL-FUJIRAH UNITED ARAB EMIRATES DIVISION 1 GROUP A KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxjJwxJUUf1gacKSg/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:00 WIB SECTION PALOISE VS CLERMONT FRANCE RUGBY TOP14 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -128,7 +134,7 @@ http://193.47.62.59/hls/LTTTAAAAAAQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:00 WIB HEARTS VS HIBERNIAN SCOTTISH PREMIERSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798376325-0-0-5289ea66958f3d8f231acb46beb3a879&token=9411f42f919f94a5&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798379841-0-0-9a66aba57400e0dfa5f7fd18253cce10&token=6eded84ce93cd6c1&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:00 WIB PERSIB BANDUNG VS PSIM YOGYAKARTA INDONESIA LIGA 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -178,12 +184,6 @@ http://193.47.62.44/hls/HH888AAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/HH888AAAA.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB CHONBURI VS SUKHOTHAI COLATV
-https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB CHAVES VS TORREENSE COLATV
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB RATCHABURI VS RASI SALAI UNITED COLATV
-https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB MODENA VS CLB PALERMO COLATV
 https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB SISAKET UNITED VS PATTANI COLATV
