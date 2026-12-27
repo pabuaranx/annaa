@@ -54,6 +54,12 @@ https://hugh.cdn.rumble.cloud/live/d5a20b4d/live-hls/kq43-ftry/chunklist_i0_DVR.
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGftx9hHUvE7S/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:05 WIB KASHIMA ANTLERS VS YOKOHAMA FC JAPANESE EMPEROR'S CUP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgaubB9uuXgea856/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB MELBOURNE CITY VS AUCKLAND FC AUSTRALIA A-LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarNMY8cb8aRRq4t/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB MELBOURNE CITY VS AUCKLAND FC AUSTRALIA A-LEAGUE SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MwarNMY8cb8aRRq4t/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB HUBEI U18 VS SHANGHAI U18 NATIONAL YOUTH MEN'S FOOTBALL GAMES KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5Lg5VYtvdZ2RE/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",14:00 WIB MELBOURNE CITY VS AUCKLAND FC AUSTRALIA A-LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -84,8 +90,6 @@ http://193.47.62.44/hls/QAQAQAAAAAa.m3u8
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB ADELAIDE NÁ»¯ VS CENTRAL COAST MARINERS WOMEN COLATV
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB SEOUL KNIGHTS VS MOBIS PHOEBUS COLATV
-https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB BRISBANE BULLETS VS CAIRNS TAIPANS COLATV
 https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB CLB MELBOURNE CITY VS AUCKLAND FC COLATV
