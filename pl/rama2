@@ -70,8 +70,6 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB AREMA FC VS PERSITA TANGERANG INDONESIAN SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavnkJc5EPqqmA/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:30 WIB THÁ» CÃ´NG - VIETTEL U19 II VS PVF VIETNAM U19 VIETNAM U19 CHAMPIONSHIP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5R5zptUYkJSSU/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SYDNEY FC VS MACARTHUR FC AUSTRALIA A-LEAGUE SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarNNHcwUkTKfvdN/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SYDNEY FC VS MACARTHUR FC AUSTRALIA A-LEAGUE SERVER 2 KICKLIVE
@@ -110,5 +108,7 @@ http://193.47.62.55/hls/IBBBA.m3u8
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB AREMA MALANG VS PERSITA COLATV
 https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 17:00 WIB WONJU DONGBU PROMY VS BUSAN KTF SONICBOOM COLATV
+https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:45 WIB MELBOURNE VICTORY VS WELLINGTON PHOENIX COLATV
 https://live05.wecile.app/live/14830711.m3u8
