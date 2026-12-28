@@ -72,8 +72,6 @@ https://apxvf0ws91.yarncdn.live/live/hd-en-6MxiKay23VAGpobd2g/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKay22vC4mcCsjE/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB EL MOKAWLOON EL ARAB VS ABOU QIR FERTILIZERS SC EGYPTIAN PREMIER LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MxiKay22vC4mcCsjE/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB EAST BENGAL FC WOMEN VS KICKSTART KARNATAKA FC WOMEN INDIAN WOMEN'S LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5R6zxXbehcFjn/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:50 WIB AL-ANWAR CLUB VS AL-RAED SFC SAUDI ARABIA DIVISION 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdXWEu46yeT53W/playlist.m3u8
 # ===== SOURCE 15 =====
@@ -185,7 +183,9 @@ https://live05.wecile.app/live/33860426.m3u8
 https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB EL GAISH VS CERAMICA CLEOPATRA COLATV
 https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:25 WIB AL WEHDA VS CLB AL RABEEA JEDDAH COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:25 WIB AL WEHDA VS CLB AL RABEEA JEDDAH COLATV
 https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:45 WIB AL AIN VS AJMAN COLATV
 https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 23:00 WIB AL WEHDAT VS AL JAZEERA AMMAN COLATV
+https://live05.wecile.app/live/14707124.m3u8
