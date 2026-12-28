@@ -43,8 +43,6 @@ https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 4zKpfyU68wU
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB AL-TAI VS AL JEEL SAUDI ARABIA DIVISION 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdXWEnTfNCyKap/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB EAST BENGAL FC WOMEN VS KICKSTART KARNATAKA FC WOMEN INDIAN WOMEN'S LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5R6zxXbehcFjn/playlist.m3u8
 # ===== SOURCE 15 =====
@@ -129,12 +127,12 @@ http://193.47.62.50/hls/I555A.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/I555.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB AL JNDAL VS AL ULA FC COLATV
-https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB AL TAEE VS AL JEEL COLATV
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 21:50 WIB AL ANWAR SA VS AL-RAED COLATV
 https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB EL GOUNA VS GHAZL EL MAHALLAH COLATV
+https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB ARAB CONTRACTORS VS CLB ABO QAIR SEMADS COLATV
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB GALA LÁ»
