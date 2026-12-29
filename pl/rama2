@@ -187,9 +187,9 @@ http://193.47.62.44/hls/KKKKfAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",07:30 WIB TORONTO RAPTORS VS NEW ORLEANS PELICANS COLATV
-https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",08:00 WIB ÄÁ»I BÃ³NG RÁ» BOSTON CELTICS VS CLEVELAND CAVALIERS COLATV
 https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",07:30 WIB TORONTO RAPTORS VS NEW ORLEANS PELICANS COLATV
+https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 09:00 WIB PHOENIX SUNS VS GOLDEN STATE WARRIORS COLATV
 https://live05.wecile.app/live/41943555.m3u8
