@@ -266,7 +266,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB EVERTON VS MANCHESTER CITY ENGLISH PREMIER LEAGUE SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798578823-0-0-df3aedadd2a65972e9eb857a8fb5035e&token=d98370b8cbde4865&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798582335-0-0-fdc1bbde6a0af331d296fcd7b6632b2c&token=bd895ffa6119d734&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB SOUTHAMPTON VS WEST HAM ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -274,7 +274,7 @@ http://193.47.62.55/hls/L111AA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB SOUTHAMPTON VS WEST HAM ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798578823-0-0-8359983b2ed0096751ed405c24a627b8&token=6b910b12d02a58da&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798582335-0-0-ca3d21b7c57f1739d012f63863a9d587&token=6cfa4d1d8502191b&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB EVERTON VS MANCHESTER CITY FOOTBALL SKY SPORT PL - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -524,12 +524,6 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 https://hugh.cdn.rumble.cloud/live/vf1v23qp/live-hls/trfs-eums/chunklist_i0_DVR.m3u8
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB HULL CITY VS LEEDS UNITED ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2HkshDoTttQ/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB HULL CITY VS LEEDS UNITED ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2HkshDoTttQ/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB TOTTENHAM HOTSPUR VS BRIGHTON HOVE ALBION ENGLISH PREMIER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj27wcEoYVYAC/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB EVERTON VS MANCHESTER CITY ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj38NqCsLQggg/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB EVERTON VS MANCHESTER CITY ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
@@ -612,7 +606,7 @@ http://193.47.62.41/hls/K555AACC.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB EVERTON VS MANCHESTER CITY ENGLISH PREMIER LEAGUE SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798578823-0-0-df3aedadd2a65972e9eb857a8fb5035e&token=d98370b8cbde4865&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798582335-0-0-fdc1bbde6a0af331d296fcd7b6632b2c&token=bd895ffa6119d734&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB SOUTHAMPTON VS WEST HAM ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -620,7 +614,7 @@ http://193.47.62.55/hls/L111AA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:15 WIB SOUTHAMPTON VS WEST HAM ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798578823-0-0-8359983b2ed0096751ed405c24a627b8&token=6b910b12d02a58da&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798582335-0-0-ca3d21b7c57f1739d012f63863a9d587&token=6cfa4d1d8502191b&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB BIRMINGHAM VS CARDIFF CITY ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -813,18 +807,22 @@ http://193.47.62.41/hls/P333.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/DHHHA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB TOTTENHAM VS BRIGHTON ENGLISH PREMIER LEAGUE SERVER 2 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798579707-0-0-1fda55d580efddb2d7a9e4a82093f083&token=2515214f0bd0b4b4&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB HULL CITY VS LEEDS UNITED ENGLISH PREMIER LEAGUE SERVER 2 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798579708-0-0-0f6258b63b3ed110d1f17a58ab88cc8f&token=f529b8bff484c63a&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB SOUTH CAROLINA VS EAST CAROLINA NCAA AMERICAN FOOTBALL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/rrrrr.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB BASKONIA VS VALENCIA BASKETBALL EUROLEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/DHHH.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:15 WIB DARTS PDC WORLD CHAMPIONSHIP DARTS FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.47/hls/LTTTAAAAAAQQQQ.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",00:00 WIB MMA OKTAGON 100 MMA FIGHTING FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/biii.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB EVERTON VS MANCHESTER CITY COLATV
 https://live05.wecile.app/live/16226575.m3u8
