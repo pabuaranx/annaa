@@ -2,14 +2,10 @@
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB TOTTENHAM VS BRIGHTON ENGLISH PREMIER LEAGUE SERVER 2 FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",00:00 WIB MMA OKTAGON 100 MMA FIGHTING FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798579707-0-0-1fda55d580efddb2d7a9e4a82093f083&token=2515214f0bd0b4b4&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB HULL CITY VS LEEDS UNITED ENGLISH PREMIER LEAGUE SERVER 2 FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798579708-0-0-0f6258b63b3ed110d1f17a58ab88cc8f&token=f529b8bff484c63a&device=4&platform=rrty
+http://193.47.62.41/hls/biii.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB HULL CITY VS LEEDS UNITED FOOTBALL PEACOCK - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -536,26 +532,14 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgzGg3GGw8i4x/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7K9aJS5MBW/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB BROMLEY VS OXFORD UNITED ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7Gx6RxFS2c/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB CAMBRIDGE UNITED VS DONCASTER ROVERS ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7PYY3PjBVJ/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB LEYTON ORIENT VS LEICESTER CITY ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7MM4AuuGLQ/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB PLYMOUTH ARGYLE VS MILTON KEYNES DONS ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7TwVnMP1o6/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB STOCKPORT COUNTY VS HUDDERSFIELD TOWN ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7YLTXK2r6t/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB WYCOMBE WANDERERS VS STEVENAGE BOROUGH ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz71ZjLbU1xL/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB READING VS PETERBOROUGH UNITED ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz6yNFU7e6oS/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB ACCRINGTON STANLEY VS ROTHERHAM UNITED ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGbdaQ8ucZZi/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB CREWE ALEXANDRA VS TRANMERE ROVERS ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGb6ofxC3jRA/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB GILLINGHAM VS BARNET ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGb4cC5iDpGG/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB GRIMSBY TOWN VS OLDHAM ATHLETIC ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZwP2vEeCq2NCYQ/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB PORT VALE VS BRISTOL ROVERS ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwP2vK3AZz22rC/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB ROCHDALE VS SALFORD CITY ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
@@ -576,8 +560,6 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShgJesMZRVA8/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShgGTPV5ba1E/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB MILLWALL VS PORTSMOUTH ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShgP3q6X5KTv/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB NORWICH CITY VS CHARLTON ATHLETIC ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShgLrME3FQK2/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB WATFORD VS WOLVERHAMPTON WANDERERS ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShgRFJxzuEcp/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB WEST BROMWICH ALBION VS PRESTON NORTH END ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP KICKLIVE
@@ -826,10 +808,6 @@ http://193.47.62.41/hls/biii.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB EVERTON VS MANCHESTER CITY COLATV
 https://live05.wecile.app/live/16226575.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB TOTTENHAM HOTSPUR VS BRIGHTON & HOVE ALBION FC COLATV
-https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB CLB HULL CITY VS CLB LEEDS UNITED COLATV
-https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB SOUTHAMPTON VS WEST HAM UNITED COLATV
 https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB CLB BURNLEY VS LINCOLN COLATV
