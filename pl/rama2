@@ -55,8 +55,6 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 4zKpfyU68wU
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB BANGLADESH POLICE CLUB VS ARAMBAGH KS BANGLADESH FEDERATION CUP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxjJqQ6XKz7bXXZ9a/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:45 WIB MELBOURNE VICTORY VS WELLINGTON PHOENIX AUSTRALIA A-LEAGUE SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarNNGnYi82fgdkU/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:45 WIB MELBOURNE VICTORY VS WELLINGTON PHOENIX AUSTRALIA A-LEAGUE SERVER 2 KICKLIVE
@@ -91,7 +89,5 @@ http://193.47.62.44/hls/55666.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:45 WIB MELBOURNE VICTORY VS WELLINGTON PHOENIX COLATV
 https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SYDNEY VS MELBOURNE TIGERS COLATV
-https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",17:00 WIB ANYANG KGC VS LG SAKERS COLATV
 https://live05.wecile.app/live/56998120.m3u8
