@@ -13,6 +13,24 @@ http://193.47.62.44/hls/Y999.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WREXHAM VS BLACKBURN ROVERS ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798570713-0-0-bce418a8369ff4ff82a80064aad0c9ea&token=f1354fd520fb6977&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=659aee08881789d54ea5a07541378b1d:34011b9b2ed78e46363d882c101293e8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1/0a69cedf167b49b1ac3a353b3421ea15/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3cb07211c4e4bc2075c4f0c179f92fc7:d9ce82f47cc16935a741791ef565926c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL BEIN ENGLISH - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL HD SERVER
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
@@ -38,6 +56,24 @@ https://live.msnetworks.net/a-sports/master.m3u8
 https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB SOUTH AFRICA WOMEN VS INDIA WOMEN CRICKET HOTSTAR ENG - IN
 https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=659aee08881789d54ea5a07541378b1d:34011b9b2ed78e46363d882c101293e8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1/0a69cedf167b49b1ac3a353b3421ea15/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3cb07211c4e4bc2075c4f0c179f92fc7:d9ce82f47cc16935a741791ef565926c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL BEIN ENGLISH - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WREXHAM VS BLACKBURN ROVERS FOOTBALL HD SERVER
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
 # ===== SOURCE 6 =====
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:03:32 PM 16-10-2026
@@ -56,8 +92,14 @@ https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAXPcMRGAkg/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAdz3xrjvDN/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",00:45 WIB HAPOEL PETAH TIKVA VS MACCABI HAIFA ISRAEL PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puASzecTcLSt/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB TTEAM RHINO FC VS MMEDINA UNITED FC GAMBIA LEAGUE FIRST DIVISION KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxgagXhgjd9dC7DGC/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB BEITAR JERUSALEM VS BNEI SAKHNIN ISRAEL PREMIER LEAGUE KICKLIVE  - TANPA M3U8
+tanpa m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB MODERN SPORT FC VS AL MASRY EGYPTIAN PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxiKay22xPYe62nt8/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WREXHAM VS BLACKBURN ROVERS ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShWVPQwJT8Rv/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB PENAFIEL VS AMARANTE LIGA PORTUGAL 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MweKnKHDN76kyXMKE/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WREXHAM VS BLACKBURN ROVERS ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -66,7 +108,7 @@ http://193.47.62.44/hls/Y999.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WREXHAM VS BLACKBURN ROVERS ENGLISH CHAMPIONSHIP SERVER 2 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798570713-0-0-bce418a8369ff4ff82a80064aad0c9ea&token=f1354fd520fb6977&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB SWITZERLAND U20 VS CZECH REPUBLIC U20 HOCKEY WORLD CUP U20 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -176,8 +218,6 @@ http://193.47.62.41/hls/QQQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/FRRRA.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AL WEHDAT VS AL JAZEERA AMMAN COLATV
-https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB CLB WREXHAM VS BLACKBURN ROVERS COLATV
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB PENAFIEL VS AMARANTE COLATV
