@@ -27,10 +27,6 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB SOUTH AFRICA VS ENGLAND CRICKET A SPORTS HD
 https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB D3 T20 TROPHY CRICKET T SPORTS - AQ
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB D3 T20 TROPHY CRICKET T SPORTS - LQ
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB HOBART HURRICANES VS MELBOURNE STARS CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -59,10 +55,6 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 4zKpfyU68wU
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB BASHUNDHARA KINGS VS PWD SPORTS CLUB BANGLADESH FEDERATION CUP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxjJqQ6XrkqnF6PJ8/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB MSPCC CITY CLUB VS DHAKA WANDERERS BANGLADESH FEDERATION CUP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxjJqQ6XpZMumGU9E/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB BANGLADESH POLICE CLUB VS ARAMBAGH KS BANGLADESH FEDERATION CUP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjJqQ6XKz7bXXZ9a/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:45 WIB MELBOURNE VICTORY VS WELLINGTON PHOENIX AUSTRALIA A-LEAGUE SERVER 1 KICKLIVE
