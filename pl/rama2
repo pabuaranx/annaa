@@ -6,6 +6,10 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/biii.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 01:00 WIB WREXHAM VS BLACKBURN ROVERS ENGLISH CHAMPIONSHIP FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/Y999.m3u8
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
 #LAST_UPDATE:06:49 PM 29-12-2026
@@ -44,6 +48,10 @@ https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AAL WEHDAT VS AL JAZEERA JORDAN PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjot1sqCBC9QVsxt/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",00:30 WIB IRONI TIBERIAS VS MACCABI PETAH TIKVA FC ISRAEL PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAXPcMRGAkg/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",00:30 WIB HAPOEL KIRYAT SHMONA VS HAPOEL JERUSALEM ISRAEL PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAdz3xrjvDN/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:45 WIB AL-AIN FC VS AJMAN UNITED ARAB EMIRATES ADNOC PRO-LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjK1DGiRSWcpUpJ4/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB TTEAM RHINO FC VS MMEDINA UNITED FC GAMBIA LEAGUE FIRST DIVISION KICKLIVE
@@ -160,8 +168,6 @@ http://193.47.62.41/hls/QQQQAAAAQQ.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:45 WIB AL AIN VS AJMAN COLATV
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:25 WIB AL WEHDA VS CLB AL RABEEA JEDDAH COLATV
-https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AL WEHDAT VS AL JAZEERA AMMAN COLATV
 https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 01:00 WIB CLB WREXHAM VS BLACKBURN ROVERS COLATV
@@ -170,6 +176,8 @@ https://live05.wecile.app/live/75915087.m3u8
 https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 01:00 WIB FC TÆ°Æ¡NG LAI VS EL MASRY COLATV
 https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 01:00 WIB ZED FC VS SMOUHA COLATV
+https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:40 WIB AL-ADALAH VS AL ZULFI COLATV
 https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB CLB AL QUWA AL JAWIYA VS AL JOLAN SC COLATV
