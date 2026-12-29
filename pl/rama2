@@ -45,10 +45,6 @@ https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB AL-ARABI(JOR) VS AL-HUSSEIN SC (IRBID) JORDAN PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjot1sfGKJ7i3mmz/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:45 WIB AL OKHDOOD VS AL-OROBAH FC SAUDI ARABIA DIVISION 1 SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdXWENHNnvtEtx/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:45 WIB AL OKHDOOD VS AL-OROBAH FC SAUDI ARABIA DIVISION 1 SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MxiZdXWENHNnvtEtx/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:45 WIB MES SHAHR BABAK FC VS TRACTOR S.C. IRAN PRO LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxk4VEjuZcQURrMEx/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:55 WIB DUBAI UNITED VS KHOR FAKKAN SSC UNITED ARAB EMIRATES ADNOC PRO-LEAGUE KICKLIVE
@@ -111,9 +107,13 @@ http://193.47.62.41/hls/HEEEE.m3u8
 https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:55 WIB AL SHARJAH VS AL NASR DUBAI COLATV
 https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:20 WIB AL BUKAYRIYAH VS AL NAJMA COLATV
-https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:45 WIB AL-OKHDOOD VS AL-ORUBAH COLATV
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB AL ARABI VS AL HUSSEIN COLATV
 https://live05.wecile.app/live/33860426.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB CLB AL TALABA VS MOSUL FC COLATV
+https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB CLB WADI DEGLA VS ASYUT PETROLEUM COLATV
+https://live05.wecile.app/live/75915087.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:00 WIB EL GAISH VS CERAMICA CLEOPATRA COLATV
+https://live05.wecile.app/live/07428422.m3u8
