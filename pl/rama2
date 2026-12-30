@@ -43,10 +43,14 @@ insertar
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",00:45 WIB HAPOEL HAIFA VS MACCABI NETANYA ISRAEL PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAVC8UwSFbn/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AL QUWA AL JAWIYA VS AAL JOLAN SC IRAQ STARS LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPgegonNjhr/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB NNEWROZ VS EERBIL IRAQ STARS LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwyYuuFgL8HHz/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB HAPOEL RAMAT GAN VS HAPOEL TEL AVIV ISRAEL PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAZb6Du65ua/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB SL BENFICA B VS SPORTING CP B LIGA PORTUGAL 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MweKnKHDFWf9Y3brY/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB FEIRENSE VS CD TONDELA LIGA PORTUGAL 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MweKnKHDKuctVhSAL/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WYDAD CASABLANCA VS AS FAR RABAT THE BOTOLA PRO KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1oXj1mHVhj2Vv/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB TENNIS ATP THE SIX KINGS SLAM TENNIS ATP FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -76,6 +80,10 @@ http://193.47.62.41/hls/D444A.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D444.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB LEKSAND VS KALMAR SWEDEN HOCKEYALLSVENSKAN FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/D888AAAAAq.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",01:00 WIB WYDAD AC VS FAR RABAT MOROCCO BOTOLA PRO FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -145,11 +153,9 @@ http://193.47.62.41/hls/F7777.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D444AAAAAQQ.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB NEWROZ SC(IRQ) VS ERBIL COLATV
-https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB CLB AL QUWA AL JAWIYA VS AL JOLAN SC COLATV
 https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AL-FAISALY AMMAN VS AL SALT COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB BENFICA B VS SPORTING CP B COLATV
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB FEIRENSE VS CD TONDELA COLATV
 https://live05.wecile.app/live/99121525.m3u8
