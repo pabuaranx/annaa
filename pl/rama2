@@ -42,16 +42,8 @@ https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9
 insertar.m3u8
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB ASTON VILLA VS LIVERPOOL ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj3HYjVVSLToe/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB ASTON VILLA VS LIVERPOOL ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj3HYjVVSLToe/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB LUSITANIA FC VS UNIAO LEIRIA LIGA PORTUGAL 2 SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweKnKHDQJadTMGU8/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB LUSITANIA FC VS UNIAO LEIRIA LIGA PORTUGAL 2 SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MweKnKHDQJadTMGU8/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:15 WIB ESTORIL VS ALVERCA PORTUGUESE PRIMERA LIGA KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweLB35hrMrTBEk5e/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT",TIDAK ADA PERTANDINGAN - TANPA M3U8
+tanpa m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",05:00 WIB GERMANY U20 VS SLOVAKIA U20 HOCKEY WORLD CUP U20 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
