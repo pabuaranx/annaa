@@ -44,6 +44,10 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdXW4yCCwwzxrc/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjK1E33fsV76H2sz/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:55 WIB AL WAHDA(UAE) VS HATTA UNITED ARAB EMIRATES ADNOC PRO-LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjK1E33dg1EcT7j6/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB AL-MINA'A SC VS AL SHORTA IRAQ STARS LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPcFj4piuQ4/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB AL-NAFT SC VS AL ZAWRAA SC IRAQ STARS LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPa4FCLtzFA/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:30 WIB AL NAFT VS AL ZAWRAA IRAQ STARS LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -100,12 +104,8 @@ https://live05.wecile.app/live/79665343.m3u8
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:20 WIB AL-SAQER VS HAJER COLATV
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB QINGDAO GUOXIN AQUATIC PRODUCTS VS SHANGHAI COLATV
-https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB SHANXI FENJIU VS BEIJING KONGGU COLATV
 https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB ZHEJIANG EAST SUNSHINE MEDICINE VS JIUTAI RURAL COMMERCIAL BANK COLATV
-https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:15 WIB KUCHING CITY FC VS PENANG COLATV
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB SHABAB AL ORDON VS SHABAB AL ORDON COLATV
