@@ -43,8 +43,6 @@ insertar
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB PREAH KHAN REACH SVAY RIENG FC VS PHNOM PENH CROWN FC CAMBODIAN PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxipEnZGHqzmJDZTn/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:50 WIB THANH HOA U19 VS SONG LAM NGHE AN U19 VIETNAM U19 CHAMPIONSHIP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5TKxmwFVxCjdA/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB BURIRAM UNITED VS BG PATHUM UNITED THAI LEAGUE 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarK9UerXsRbyhdS/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB SINGHA CHIANGRAI UNITED VS PORT FC THAI LEAGUE 1 KICKLIVE
@@ -77,3 +75,7 @@ https://live05.wecile.app/live/87379114.m3u8
 https://live05.wecile.app/live/56998120.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB ZHEJIANG EAST SUNSHINE MEDICINE VS JIUTAI RURAL COMMERCIAL BANK COLATV
 https://live05.wecile.app/live/19919577.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 19:15 WIB KUCHING CITY FC VS PENANG COLATV
+https://live05.wecile.app/live/59444581.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 19:20 WIB AL-SAQER VS HAJER COLATV
+https://live05.wecile.app/live/88508431.m3u8
