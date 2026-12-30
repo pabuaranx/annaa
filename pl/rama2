@@ -43,8 +43,6 @@ insertar
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AL-FAISALY AMMAN VS AAL-SALT JORDAN PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjot1spfQTxgw3pL/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:15 WIB AAL SEEB VS AL SHABAB OMAN PROFESSIONAL LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5RrKYYirJXpsr/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:45 WIB AAL JAZIRA VS BANIYAS CLUB UNITED ARAB EMIRATES ADNOC PRO-LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjK1E33kGSr3vsBn/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AL QUWA AL JAWIYA VS AAL JOLAN SC IRAQ STARS LEAGUE KICKLIVE
@@ -54,10 +52,6 @@ https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwyYuuFgL8HHz/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB WYDAD TEMARA VS RAJA CLUB ATHLETIC THE BOTOLA PRO KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1oXZCVq5Skfmi/playlist.m3u8
 # ===== SOURCE 15 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",00:00 WIB AEL VS AEK CYPRUS BASKETBALL FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/5KKKA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",23:55 WIB TENNIS ATP THE SIX KINGS SLAM TENNIS ATP FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -111,5 +105,3 @@ https://live05.wecile.app/live/79665343.m3u8
 https://live05.wecile.app/live/87547578.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",23:00 WIB AL-FAISALY AMMAN VS AL SALT COLATV
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:10 WIB AL ETTIFAQ VS CLB AL FAYHA COLATV
-https://live05.wecile.app/live/14830711.m3u8
