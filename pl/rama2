@@ -4,6 +4,19 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB SIR SUSA SCAI PERUGIA - VERO VOLLEY MONZA DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
 https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/4uzv-qbok/chunklist_i0_DVR.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB ITAS TRENTINO - RANA VERONA DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
+http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=led-stadium
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB COVENTRY CITY VS BRENTFORD FOOTBALL SKY SPORT PL - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB NEWCASTLE UNITED VS NOTTINGHAM FOREST FOOTBALL SKY SPORT PL - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1/575f67f6b552422dba30742c7f965bcb/cenc.mpd
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
 #LAST_UPDATE:06:49 PM 29-12-2026
@@ -12,6 +25,17 @@ https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/4uzv-qbok/chunklist_i0_DVR.
 #LIVE_COUNT:0
 #UPCOMING_COUNT:0
 # ===== SOURCE 5 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB COVENTRY CITY VS BRENTFORD FOOTBALL SKY SPORT PL - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB NEWCASTLE UNITED VS NOTTINGHAM FOREST FOOTBALL SKY SPORT PL - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1/575f67f6b552422dba30742c7f965bcb/cenc.mpd
 # ===== SOURCE 6 =====
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:03:32 PM 16-10-2026
@@ -23,17 +47,33 @@ https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/4uzv-qbok/chunklist_i0_DVR.
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB SIR SUSA SCAI PERUGIA - VERO VOLLEY MONZA DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
 https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/4uzv-qbok/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB ITAS TRENTINO - RANA VERONA DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
-insertar
+http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=led-stadium
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB CUCINE LUBE CIVITANOVA - CISTERNA VOLLEY DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
 insertar
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",00:45 WIB HAPOEL HAIFA VS MACCABI NETANYA ISRAEL PREMIER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAVC8UwSFbn/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB HAPOEL RAMAT GAN VS HAPOEL TEL AVIV ISRAEL PREMIER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAZb6Du65ua/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:30 WIB MACCABI TEL AVIV VS HAPOEL BEER SHEVA ISRAEL PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAbna6Nv14U/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB CRYSTAL PALACE VS BOURNEMOUTH AFC ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj38LdizramXn/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB CRYSTAL PALACE VS BOURNEMOUTH AFC ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj38LdizramXn/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB FULHAM VS ARSENAL ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj37r4UgcqrY8/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB FULHAM VS ARSENAL ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj37r4UgcqrY8/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB MANCHESTER UNITED VS SUNDERLAND ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2HNttX1CjMS/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB MANCHESTER UNITED VS SUNDERLAND ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2HNttX1CjMS/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB NEWCASTLE UNITED VS NOTTINGHAM FOREST ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2HLhQeXNpCY/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB NEWCASTLE UNITED VS NOTTINGHAM FOREST ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2HLhQeXNpCY/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB COVENTRY CITY VS BRENTFORD ENGLISH PREMIER LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7bhnKnAxSc/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB COVENTRY CITY VS BRENTFORD ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7bhnKnAxSc/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB SL BENFICA B VS SPORTING CP B LIGA PORTUGAL 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweKnKHDFWf9Y3brY/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB FEIRENSE VS CD TONDELA LIGA PORTUGAL 2 KICKLIVE
@@ -41,6 +81,14 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweKnKHDKuctVhSAL/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WYDAD CASABLANCA VS AS FAR RABAT THE BOTOLA PRO KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1oXj1mHVhj2Vv/playlist.m3u8
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB MANCHESTER UNITED VS SUNDERLAND ENGLISH PREMIER LEAGUE SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558748_gqzm.m3u8?auth_key=1798662296-0-0-d26014822128b8ee736459745ea59f6e&token=e28fff4f1b04d467&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB FULHAM VS ARSENAL ENGLISH PREMIER LEAGUE SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558739_gqzm.m3u8?auth_key=1798662316-0-0-290b0eab1865124b7a2efb1b9d49cf37&token=1ee15c5f1484846d&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:30 WIB VIRTUS BOLOGNA VS OLIMPIA MILANO BASKETBALL EUROLEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -181,26 +229,4 @@ http://193.47.62.41/hls/6IIIAAQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D888AAAAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 03:00 WIB BERKANE VS FUS RABAT MOROCCO BOTOLA PRO FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/D888AAAA.m3u8
-# ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB MANCHESTER UNITED VS SUNDERLAND COLATV
-https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB FULHAM VS ARSENAL COLATV
-https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB NEWCASTLE UNITED VS NOTTINGHAM FOREST COLATV
-https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB CRYSTAL PALACE VS BOURNEMOUTH COLATV
-https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB CLB COVENTRY CITY VS BRENTFORD COLATV
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB BENFICA B VS SPORTING CP B COLATV
-https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB FEIRENSE VS CD TONDELA COLATV
-https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:45 WIB RANGERS VS DUNDEE FC COLATV
-https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:45 WIB DUNDEE UTD VS CELTIC COLATV
-https://live05.wecile.app/live/87547578.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 03:00 WIB BERKANE VS
