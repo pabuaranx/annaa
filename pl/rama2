@@ -41,8 +41,6 @@ insertar
 insertar
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:30 WIB PVF VIETNAM U19 VS CONG AN HA NOI U19 VIETNAM U19 CHAMPIONSHIP KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5TKxjjmdUNpUG/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB AYUTTHAYA FC VS RATCHABURI FC THAI LEAGUE CUP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVHLrfTsAB9sYt/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB KIRIVONG SOK SEN CHEY VS LIFE FC CAMBODIA CUP KICKLIVE
@@ -73,3 +71,5 @@ https://live05.wecile.app/live/59444581.m3u8
 https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB BRISBANE BULLETS VS ADELAIDE 36ERS COLATV
 https://live05.wecile.app/live/82054853.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 17:00 WIB MOBIS PHOEBUS VS INCHEON COLATV
+https://live05.wecile.app/live/90865415.m3u8
