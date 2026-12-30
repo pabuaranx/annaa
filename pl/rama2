@@ -116,8 +116,10 @@ https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2HLhQeXNpCY/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7bhnKnAxSc/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:30 WIB COVENTRY CITY VS BRENTFORD ENGLISH PREMIER LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7bhnKnAxSc/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB WYDAD CASABLANCA VS AS FAR RABAT THE BOTOLA PRO KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1oXj1mHVhj2Vv/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB DUNBEHOLDEN FC VS MONTEGO BAY UTD JAMAICA PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWq9saJW3NYGm6/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB HUMBLE LIONS VS TREASURE BEACH JAMAICA PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWq9sY72AtiMcC/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB ABERDEEN F.C. VS MOTHERWELL F.C. SCOTTISH PREMIERSHIP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1uKQxVNdLPU5n/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB DUNDEE UNITED VS CELTIC FC SCOTTISH PREMIERSHIP KICKLIVE
@@ -130,6 +132,10 @@ https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1uKQzgrVpDPEg/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1uKQW7cBaUUF2/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB ST JOHNSTONE F.C. VS HEART OF MIDLOTHIAN F.C. SCOTTISH PREMIERSHIP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1uKQTv8K6eZ68/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB DHJ DIFAA HASSANI JADIDI VS MAGHREB FEZ THE BOTOLA PRO KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1oXj3xmNBYwep/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",03:00 WIB RENAISSANCE DE BERKANE VS FUS RABAT THE BOTOLA PRO KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxip1oXibazvRdwp4/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",03:00 WIB KENTUCKY VS PENN STATE NCAA AMERICAN FOOTBALL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -316,12 +322,12 @@ https://live05.wecile.app/live/97885009.m3u8
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB BENFICA B VS SPORTING CP B COLATV
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB FEIRENSE VS CD TONDELA COLATV
-https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB DUNDEE UTD VS CELTIC COLATV
 https://live05.wecile.app/live/87547578.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",02:45 WIB RANGERS VS DUNDEE FC COLATV
 https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 03:15 WIB CLB ESTORIL VS ALVERCA COLATV
+https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 03:15 WIB ASTON VILLA VS LIVERPOOL COLATV
 https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 03:15 WIB CLB IPSWICH TOWN VS CHELSEA COLATV
