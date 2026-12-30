@@ -35,7 +35,7 @@ https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540
 # ===== SOURCE 7 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",02:00 WIB SIR SUSA SCAI PERUGIA - VERO VOLLEY MONZA DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
 insertar
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[BELUM MULAI] 02:30 WIB VOLLYBRE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[BELUM MULAI] 02:30 WIB ITAS TRENTINO - RANA VERONA DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
 insertar
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[BELUM MULAI] 02:30 WIB CUCINE LUBE CIVITANOVA - CISTERNA VOLLEY DEL MONTE COPPA ITALIA SUPERLEGA - QFSVOLLYBRE
 insertar
@@ -171,13 +171,13 @@ http://193.47.62.41/hls/D888AA.m3u8
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",01:00 WIB FEIRENSE VS CD TONDELA COLATV
 https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB CLB COVENTRY CITY VS CÃ¢U LÁº¡C BÁ» BÃ³NG ÄÃ¡ BRENTFORD COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB CLB COVENTRY CITY VS BRENTFORD COLATV
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB CRYSTAL PALACE VS CÃ¢U LÁº¡C BÁ» BÃ³NG ÄÃ¡ BOURNEMOUTH COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB CRYSTAL PALACE VS BOURNEMOUTH COLATV
 https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB CÃ¢U LÁº¡C BÁ» BÃ³NG ÄÃ¡ FULHAM VS ARSENAL COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB NEWCASTLE UNITED VS NOTTINGHAM FOREST COLATV
+https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB FULHAM VS ARSENAL COLATV
 https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB MANCHESTER UNITED VS SUNDERLAND COLATV
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 02:30 WIB CÃ¢U LÁº¡C BÁ» BÃ³NG ÄÃ¡ NEWCASTLE UNITED VS CÃ¢U LÁº¡C BÁ» BÃ³NG ÄÃ¡ NOTTINGHAM FOREST COLATV
-https://live05.wecile.app/live/14707124.m3u8
