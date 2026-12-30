@@ -38,8 +38,12 @@ insertar
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPcFj4piuQ4/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB AL-NAFT SC VS AL ZAWRAA SC IRAQ STARS LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPa4FCLtzFA/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:40 WIB AL-ADALAH VS AL ZULFI SAUDI ARABIA DIVISION 1 KICKLIVE
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:40 WIB AL-ADALAH VS AL ZULFI SAUDI ARABIA DIVISION 1 SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdXW53bAgueoAQ/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:40 WIB AL-ADALAH VS AL ZULFI SAUDI ARABIA DIVISION 1 SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MxiZdXW53bAgueoAQ/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:15 WIB AL SEEB SC VS AL-SHABAB SC (SEEB) OMAN PROFESSIONAL LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5RrKYYirJXpsr/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",21:40 WIB AL ADALAH VS AL ZULFI SAUDI DIVISION 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -92,8 +96,8 @@ https://live05.wecile.app/live/07428422.m3u8
 https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB AL MINAA VS CLB AI SHORTA COLATV
 https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:15 WIB AL KARKH VS CLB ZAKHO COLATV
-https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:45 WIB AL JAZIRA VS BANI YAS COLATV
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB PYRAMIDS VS NBE SC COLATV
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:10 WIB AL ETTIFAQ VS CLB AL FAYHA COLATV
