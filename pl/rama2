@@ -40,7 +40,13 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdXW53bAgueoAQ/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MxiZdXW53bAgueoAQ/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:15 WIB AL SEEB SC VS AL-SHABAB SC (SEEB) OMAN PROFESSIONAL LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5RrKYYirJXpsr/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:45 WIB AL-JAZIRA(UAE) VS BANIYAS CLUB UNITED ARAB EMIRATES ADNOC PRO-LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxjK1E33kGSr3vsBn/playlist.m3u8
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",22:45 WIB AL JAZIRA VS BANI YAS UAE LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JJ777AA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",21:40 WIB AL ADALAH VS AL ZULFI SAUDI DIVISION 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -49,26 +55,6 @@ http://193.47.62.41/hls/JJ777AAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/6III.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:30 WIB AL NAFT VS AL ZAWRAA IRAQ STARS LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JV444AA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:30 WIB AL MINAA VS AL SHORTA IRAQ STARS LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JV444A.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:00 WIB FOUNTAIN GATE VS GEITA GOLD TANZANIA LIGI KUU BARA FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/JJ777AAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",20:00 WIB AL BUQAA VS SHABAB AL ORDON JORDAN PREMIER LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JV444.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:55 WIB SHABAB AL AHLI DUBAI VS ITTIHAD KALBA UAE LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JJ777AA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:55 WIB AL WAHDA VS HATTA UAE LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -85,12 +71,30 @@ http://193.47.62.41/hls/JJ777.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/55666.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:00 WIB TENNIS ATP THE SIX KINGS SLAM TENNIS ATP FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/6IIIAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:00 WIB WIDAD TEMARA VS RAJA CASABLANCA MOROCCO BOTOLA PRO FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/6IIIA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:00 WIB NEWROZ VS ERBIL IRAQ STARS LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JV444AA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:00 WIB AL QUWA AL JAWIYA VS AL GOLAN IRAQ STARS LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JV444A.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:00 WIB AL FAISALY AMMAN VS AL SALT JORDAN PREMIER LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JV444.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",21:40 WIB AL-ADALAH VS AL ZULFI COLATV
 https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB AL NAFT VS AL ZAWRAA COLATV
-https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 22:45 WIB AL JAZIRA VS BANI YAS COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:45 WIB AL JAZIRA VS BANI YAS COLATV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 23:00 WIB NEWROZ SC(IRQ) VS ERBIL COLATV
 https://live05.wecile.app/live/79665343.m3u8
