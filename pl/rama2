@@ -8,6 +8,11 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
 #UPCOMING_COUNT:0
+# ===== SOURCE 5 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB D3 T20 TROPHY CRICKET T SPORTS - AQ
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB D3 T20 TROPHY CRICKET T SPORTS - LQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 # ===== SOURCE 6 =====
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:03:32 PM 16-10-2026
@@ -23,7 +28,7 @@ insertar.m3u8
 #EXTINF:-1 group-title="LIVE EVENT",TIDAK ADA PERTANDINGAN - TANPA M3U8
 tanpa m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:15 WIB CENTRAL COAST MARINERS WOMEN VS MELBOURNE CITY NÁ»¯ COLATV
-https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB ILLAWARRA HAWKS VS SOUTH EAST MELBOURNE COLATV
 https://live05.wecile.app/live/19919577.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 15:00 WIB CLB CENTRAL COAST VS CLB MELBOURNE CITY COLATV
+https://live05.wecile.app/live/59444581.m3u8
