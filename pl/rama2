@@ -65,7 +65,5 @@ http://193.47.62.55/hls/JJJJAAAa.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB CLB CENTRAL COAST VS CLB MELBOURNE CITY COLATV
 https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB ILLAWARRA HAWKS VS SOUTH EAST MELBOURNE COLATV
-https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB CAIRNS TAIPANS VS NEW ZEALAND BREAKERS COLATV
 https://live05.wecile.app/live/87379114.m3u8
