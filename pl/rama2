@@ -208,10 +208,14 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563803_gqzm.m3u8?auth_key=1798818671-0-
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:30 WIB AL NASSR VS AL HILAL SAUDI PREMIER LEAGUE FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:30 WIB AL NASSR VS AL HILAL SAUDI PREMIER LEAGUE SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/BSSSAAAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:30 WIB AL NASSR VS AL HILAL SAUDI PREMIER LEAGUE SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty
 # ===== SOURCE 3 =====
 #PLAYLIST:Prime Video Free Sports
 #LAST_UPDATE:06:49 PM 29-12-2026
@@ -294,8 +298,6 @@ insertar.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgyGonWGLcJqv/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB BARNSLEY VS NOTTS COUNTY ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgyGmb2PrnPh2/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB BLACKPOOL VS DONCASTER ROVERS ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgyGtBU1JG99i/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB BROMLEY VS STEVENAGE BOROUGH ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgyGqyz8pSDzp/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB LEYTON ORIENT VS OXFORD UNITED ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
@@ -308,6 +310,8 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgyGWCfJVzyck/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgy777VTX7haQ/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB WYCOMBE WANDERERS VS LEICESTER CITY ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgy74v1b3HnRW/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:10 WIB BLACKPOOL VS DONCASTER ROVERS ENGLISH FOOTBALL LEAGUE ONE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgyGtBU1JG99i/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB ACCRINGTON STANLEY VS SHREWSBURY TOWN ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwP2uw4MsBksKE/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB CREWE ALEXANDRA VS OLDHAM ATHLETIC ENGLISH FOOTBALL LEAGUE TWO KICKLIVE
@@ -511,10 +515,14 @@ http://193.47.62.55/hls/BSSSA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/BSSS.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:30 WIB AL NASSR VS AL HILAL SAUDI PREMIER LEAGUE FAWA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:30 WIB AL NASSR VS AL HILAL SAUDI PREMIER LEAGUE SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/BSSSAAAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 23:30 WIB AL NASSR VS AL HILAL SAUDI PREMIER LEAGUE SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",22:00 WIB SOUTHAMPTON VS CLB CARDIFF CITY COLATV
 https://live05.wecile.app/live/79665343.m3u8
