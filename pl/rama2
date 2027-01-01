@@ -68,10 +68,6 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563797_gqzm.m3u8?auth_key=1798809133-0-
 insertar.m3u8
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB ZIGONG TEAM VS DAZHOU TEAM SICHUAN CITY FOOTBALL LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxjof26oN1yn2okXA/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB PANZHIHUA TEAM VS GUANGAN TEAM SICHUAN CITY FOOTBALL LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxjof26oUcRPUHVyr/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB MILLWALL VS WOLVERHAMPTON WANDERERS ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShWiaJABQdMJ/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB MILLWALL VS WOLVERHAMPTON WANDERERS ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP SERVER 2 KICKLIVE
@@ -82,10 +78,10 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MwarmChyssQTk2ehe/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1rMy4RfcaLTPv/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB HAPOEL KFAR SABA VS MACCABI HERZLIYA ISRAEL LEUMIT LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1rMyB27E1pCrc/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB HAPOEL RAANANA VS HAPOEL AFULA ISRAEL LEUMIT LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1rMy8pdMXzHhi/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:00 WIB KIRYAT GAT VS IRONI MODIIN ISRAEL LEUMIT LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1rMyFR4xyU3AQ/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:15 WIB MUAITHER SC VS AL MESAIMEER CLUB QATAR AMIR CUP KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxgaa5PTdAVPqyt5n/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",20:30 WIB GHAZ AL SHAMAL VS DIYALA IRAQ STARS LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzP7gUkayzQQ/playlist.m3u8
 # ===== SOURCE 15 =====
