@@ -64,9 +64,23 @@ insertar.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjof26oN1yn2okXA/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB PANZHIHUA TEAM VS GUANGAN TEAM SICHUAN CITY FOOTBALL LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjof26oUcRPUHVyr/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB MILLWALL VS WOLVERHAMPTON WANDERERS ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP KICKLIVE
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB MILLWALL VS WOLVERHAMPTON WANDERERS ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShWiaJABQdMJ/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB MILLWALL VS WOLVERHAMPTON WANDERERS ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MweZwShWiaJABQdMJ/playlist.m3u8
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:50 WIB ABHA VS AL FATEH SAUDI PREMIER LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/BSSSAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:45 WIB DARTS PDC WORLD CHAMPIONSHIP DARTS FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/BSSSA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:45 WIB CYCLOCROSS IN BAAL BELGIUM CYCLOCROSS FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/BSSS.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",19:30 WIB MILLWALL VS WOLVES ENGLISH CHAMPIONSHIP SERVER 1 FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -83,28 +97,16 @@ http://193.47.62.50/hls/feeee.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 19:45 WIB DARTS PDC WORLD CHAMPIONSHIP DARTS FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BSSSA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 19:45 WIB CYCLOCROSS IN BAAL BELGIUM CYCLOCROSS FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BSSS.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 19:50 WIB ABHA VS AL FATEH SAUDI PREMIER LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/BSSSAA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 20:00 WIB COASTAL UNION VS MBEYA CITY TANZANIA LIGI KUU BARA FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/BSSSAAA.m3u8
 # ===== SOURCE 16 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB MILLWALL VS WOLVERHAMPTON WANDERERS COLATV
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB QINGDAO GUOXIN AQUATIC PRODUCTS VS SHANXI FENJIU COLATV
 https://live05.wecile.app/live/82054853.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB SHANGHAI VS BEIJING SHOUGANG COLATV
 https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:30 WIB MILLWALL VS WOLVERHAMPTON WANDERERS COLATV
-https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 19:50 WIB ABHA VS AL FATEH COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:50 WIB ABHA VS AL FATEH COLATV
 https://live05.wecile.app/live/79665343.m3u8
