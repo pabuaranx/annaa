@@ -44,12 +44,6 @@ insertar.m3u8
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB NORTH DISTRICT VS EASTERN SC CHINESE HONG KONG PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdZiXinJFDwY6L/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB WUHUA HUAJING VS YANGJIANG TEAM GUANGDONG SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUJw4HzdKoon/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB GUANGZHOU HUADU RED TREASURE VS SHAOGUAN TEAM GUANGDONG SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUK3ejc4oZGU/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB ZHANJIANG REDIAN VS NNANSHA CONSTRUCTION YOUTH GUANGDONG SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUpE4jmUwDNp/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB NEWCASTLE JETS WOMEN VS WELLINGTON PHOENIX WOMEN AUSTRALIA W-LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfu4k8tvPya8/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB ABA PREFECTURE TEAM VS YIBIN TEAM SICHUAN CITY FOOTBALL LEAGUE KICKLIVE
@@ -80,8 +74,6 @@ http://193.47.62.50/hls/SSSS.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/SSSS.m3u8
 # ===== SOURCE 16 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:45 WIB KASHIMA ANTLERS VS GAMBA OSAKA COLATV
-https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB NEWCASTLE NÁ»¯ VS WELLINGTON PHOENIX WOMEN COLATV
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB NORTH DISTRICT FC VS EASTERN AA COLATV
