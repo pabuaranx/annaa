@@ -13,32 +13,16 @@ https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:45 WIB D3 T20 TROPHY CRICKET T SPORTS - LQ
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB MELBOURNE RENEGADES VS SYDNEY SIXERS CRICKET WILLOW - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB MELBOURNE RENEGADES VS SYDNEY SIXERS CRICKET FOX SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
-https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB MELBOURNE RENEGADES VS SYDNEY SIXERS CRICKET WILLOW - ALT
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB MELBOURNE RENEGADES VS SYDNEY SIXERS CRICKET TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB MELBOURNE RENEGADES VS SYDNEY SIXERS CRICKET PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB MELBOURNE RENEGADES VS SYDNEY SIXERS CRICKET EUROSPORT HD
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB BRISBANE HEAT VS HOBART HURRICANES CRICKET WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB BRISBANE HEAT VS HOBART HURRICANES CRICKET FOX CRICKET - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
+https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB BRISBANE HEAT VS HOBART HURRICANES CRICKET WILLOW - ALT
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -79,8 +63,14 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MxgaWpQD6N6utta6L/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarNNHHj88C5pHrp/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB WESTERN SYDNEY WANDERERS FC VS MACARTHUR FC AUSTRALIA A-LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MwarNNHHj88C5pHrp/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHUNDE ORIENTAL VS CRAZY WOLF FC GUANGDONG SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUKAFBDWHJjA/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB ZHUHAI JUJIE VS SHANWEI GUANGHENG GUANGDONG SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUJffvuGYPjW/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB GUANGDONG WUCHUAN YOUTH VS HAKKA YOUTH FC GUANGDONG SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUJdUT2niUac/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB GUANGZHOU QIUXIN VS DIM TO DAK FC GUANGDONG SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUp5GpHZdYmE/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:30 WIB TASMANIA JACKJUMPERS VS PERTH BASKETBALL NBL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -106,10 +96,6 @@ http://193.47.62.50/hls/SSSSAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",11:45 WIB KASHIMA ANTLERS VS GAMBA OSAKA JAPAN EMPERORS CUP FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.50/hls/SSSSAAQ.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:00 WIB CLB WESTERN SYDNEY VS CLB MACARTHUR COLATV
 https://live05.wecile.app/live/14830711.m3u8
