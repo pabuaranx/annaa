@@ -46,8 +46,6 @@ insertar.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5R7WDLZZ5Pk9v/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB WUHUA HUAJING VS YANGJIANG TEAM GUANGDONG SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUJw4HzdKoon/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB GUANGZHOU HUADU RED TREASURE VS SHAOGUAN TEAM GUANGDONG SUPER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUK3ejc4oZGU/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB NEWCASTLE JETS WOMEN VS WELLINGTON PHOENIX WOMEN AUSTRALIA W-LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfu4k8tvPya8/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:30 WIB ABA PREFECTURE TEAM VS YIBIN TEAM SICHUAN CITY FOOTBALL LEAGUE KICKLIVE
@@ -80,5 +78,7 @@ https://live05.wecile.app/live/33860426.m3u8
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB WONJU DONGBU PROMY VS LG SAKERS COLATV
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 14:00 WIB NORTH DISTRICT FC VS EASTERN AA COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB NORTH DISTRICT FC VS EASTERN AA COLATV
 https://live05.wecile.app/live/07808742.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 14:30 WIB MOBIS PHOEBUS VS SEOUL KNIGHTS COLATV
+https://live05.wecile.app/live/56998120.m3u8
