@@ -92,3 +92,5 @@ http://193.47.62.59/hls/J888.m3u8
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",09:00 WIB PHOENIX SUNS VS NEW YORK KNICKS COLATV
 https://live05.wecile.app/live/41943555.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 11:45 WIB KASHIMA ANTLERS VS GAMBA OSAKA COLATV
+https://live05.wecile.app/live/33860426.m3u8
