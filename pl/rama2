@@ -66,22 +66,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB SYDNEY THUNDER VS PERTH SCORCHERS CRICKET WILLOW - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB SYDNEY THUNDER VS PERTH SCORCHERS CRICKET WILLOW - ALT
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB SYDNEY THUNDER VS PERTH SCORCHERS CRICKET TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB SYDNEY THUNDER VS PERTH SCORCHERS CRICKET PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:15 WIB SYDNEY THUNDER VS PERTH SCORCHERS CRICKET EUROSPORT HD
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 # ===== SOURCE 6 =====
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:03:32 PM 16-10-2026
@@ -91,16 +75,10 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #UPCOMING_COUNT:17
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",17:00 WIB KOWLOON CITY VS SHA TIN CHINESE HONG KONG PREMIER LEAGUE KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdZiXcBrdnTnde/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB CAGLIARI VS GENOA ITALIAN SERIE A SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE3EYa7fvGm6/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB CAGLIARI VS GENOA ITALIAN SERIE A SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE3EYa7fvGm6/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",17:00 WIB JUVENTUS YOUTH VS BOLOGNA U20 ITALIAN CAMPIONATO PRIMAVERA 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweKj3ZzAFYVp4fZ2/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",17:00 WIB LECCE U20 VS EMPOLI YOUTH ITALIAN CAMPIONATO PRIMAVERA 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MweKj3ZzGqz7FYR1i/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB SONG LAM NGHE AN VS PVF-CAND FC VIETNAM NATIONAL CUP KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjK4RKry99WQ5Jxx/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:00 WIB THEP XANH NAM DINH FC VS XUAN THIEN PHU THO VIETNAM NATIONAL CUP KICKLIVE
@@ -144,6 +122,18 @@ http://193.47.62.50/hls/BUUUAAAAFF.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/J111AAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 19:30 WIB BRIGHTON VS MANCHESTER UNITED ENGLISH PREMIER LEAGUE SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798893811-0-0-b0b2b00fc293105c5ee5eaba27dd8b4d&token=2521ebc280334910&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 19:30 WIB DUNDEE FC VS DUNDEE UTD SCOTTISH PREMIERSHIP SERVER 1 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/J111AAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 19:30 WIB DUNDEE FC VS DUNDEE UTD SCOTTISH PREMIERSHIP SERVER 2 FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4557680_gqzm.m3u8?auth_key=1798893811-0-0-aaf5a9b5d3362c25f90078b97c943bfc&token=9c1bc55f26da07d9&device=4&platform=rrty
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:30 WIB CLB CAGLIARI VS CLB GENOA COLATV
 https://live05.wecile.app/live/59444581.m3u8
@@ -161,5 +151,9 @@ https://live05.wecile.app/live/07808742.m3u8
 https://live05.wecile.app/live/82054853.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",18:35 WIB FUJIAN XUNXING VS LIAONING BENGANG COLATV
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 19:00 WIB AC MILAN U19 VS COMO U20 COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",19:00 WIB AC MILAN U19 VS COMO U20 COLATV
 https://live05.wecile.app/live/16226575.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 19:30 WIB BRIGHTON & HOVE ALBION FC VS MANCHESTER UNITED COLATV
+https://live05.wecile.app/live/08552895.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 19:30 WIB DUNDEE FC VS DUNDEE UTD COLATV
+https://live05.wecile.app/live/75915087.m3u8
