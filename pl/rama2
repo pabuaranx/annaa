@@ -2,8 +2,6 @@
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
 # ===== SOURCE 2 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",10:05 WIB OSAKA MARVELOUS - VICTORINA HIMEJI ROUND 11-AVOLLYBRE
-https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/fkd7-m83y/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",12:12 WIB DENSE AIRYBEES - GUNMA GREENWINGS ROUND 11-AVOLLYBRE
 http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 # ===== SOURCE 3 =====
@@ -22,16 +20,10 @@ http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 #LIVE_COUNT:0
 #UPCOMING_COUNT:17
 # ===== SOURCE 7 =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",10:05 WIB OSAKA MARVELOUS - VICTORINA HIMEJI ROUND 11-AVOLLYBRE
-https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/fkd7-m83y/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",12:12 WIB DENSE AIRYBEES - GUNMA GREENWINGS ROUND 11-AVOLLYBRE
 http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 # ===== SOURCE 10 =====
 # ===== SOURCE 14 =====
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:00 WIB WELLINGTON PHOENIX VS NEWCASTLE JETS AUSTRALIA A-LEAGUE SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6MwarNNHcygEKoVqnG/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:00 WIB WELLINGTON PHOENIX VS NEWCASTLE JETS AUSTRALIA A-LEAGUE SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6MwarNNHcygEKoVqnG/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB CRAZY WOLF FC VS ZHUHAI JUJIE GUANGDONG SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTToq3FaAqz1E/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB SHANWEI GUANGHENG VS SHUNDE ORIENTAL GUANGDONG SUPER LEAGUE KICKLIVE
@@ -40,7 +32,15 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTTouSDK8VpK2/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTTp22evZyZmi/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB DIM TO DAK FC VS GUANGDONG WUCHUAN YOUTH GUANGDONG SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTToZetUp4Zvx/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB SYDNEY FC WOMEN VS BRISBANE ROAR WOMEN AUSTRALIA W-LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfuBLaWMsj2p/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB SYDNEY FC WOMEN VS BRISBANE ROAR WOMEN AUSTRALIA W-LEAGUE SERVER 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4gGfuBLaWMsj2p/playlist.m3u8
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",13:00 WIB CANBERRA W VS MELBOURNE VICTORY W AUSTRALIA A-LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/bbbb.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",12:50 WIB SYDNEY W VS BRISBANE ROAR W AUSTRALIA A-LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -57,16 +57,14 @@ http://193.47.62.55/hls/bbbbA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 13:00 WIB CANBERRA W VS MELBOURNE VICTORY W AUSTRALIA A-LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/bbbb.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:00 WIB WELLINGTON PHOENIX VS NEWCASTLE JETS COLATV
 https://live05.wecile.app/live/59444581.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB SYDNEY NÁ»¯ VS BRISBANE ROAR NÁ»¯ COLATV
+https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:00 WIB INCHEON VS BUSAN KTF SONICBOOM COLATV
 https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 12:50 WIB SYDNEY NÁ»¯ VS BRISBANE ROAR NÁ»¯ COLATV
-https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 13:00 WIB CANBERRA NÁ»¯ VS MELBOURNE VICTORY NÁ»¯ COLATV
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB CANBERRA NÁ»¯ VS MELBOURNE VICTORY NÁ»¯ COLATV
 https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 13:30 WIB ILLAWARRA HAWKS VS CAIRNS TAIPANS COLATV
+https://live05.wecile.app/live/41943555.m3u8
