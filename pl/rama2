@@ -32,6 +32,8 @@ http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarNNHcygEKoVqnG/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",11:00 WIB WELLINGTON PHOENIX VS NEWCASTLE JETS AUSTRALIA A-LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MwarNNHcygEKoVqnG/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:30 WIB DIM TO DAK FC VS GUANGDONG WUCHUAN YOUTH GUANGDONG SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTToZetUp4Zvx/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",11:00 WIB WELLINGTON PHOENIX VS NEWCASTLE JETS AUSTRALIA A-LEAGUE FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
