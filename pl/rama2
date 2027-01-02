@@ -47,6 +47,8 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJSj9hvrmXTbZA/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUUfvnfveLEC/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAN UNITED VS YANGON CITY MYANMAR PROFESSIONAL LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5TJxeJ8PztvKr/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",16:00 WIB HANTHARWADY UNITED VS DAGON STAR UNITED MYANMAR PROFESSIONAL LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5TJxXhgnZRAsA/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB KANDAL UNITED VS PHNOM PENH CITY FC CAMBODIAN LEAGUE 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUUdjJoSpR5J/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAOGUAN TEAM VS ZHANJIANG REDIAN GUANGDONG SUPER LEAGUE KICKLIVE
@@ -93,10 +95,6 @@ http://193.47.62.55/hls/HNNN.m3u8
 # ===== SOURCE 16 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:40 WIB SYDNEY FC VS CLB BRISBANE ROAR COLATV
 https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB WS WANDERERS NÁ»¯ VS ADELAIDE NÁ»¯ COLATV
-https://live05.wecile.app/live/18812304.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB EASTERN DISTRICT SA VS LEE MAN WARRIORS COLATV
-https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAN UNITED VS YANGON CITY COLATV
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB ADELAIDE 36ERS VS SOUTH EAST MELBOURNE COLATV
