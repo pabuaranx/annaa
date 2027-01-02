@@ -42,7 +42,9 @@ https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4gGfuBLaWMsj2p/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfu996dt3osv/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB CANBERRA UNITED WOMEN VS MELBOURNE VICTORY WOMEN AUSTRALIA W-LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4gGfu996dt3osv/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB WS WANDERERS WOMEN VS ADELAIDE UNITED WOMEN AUSTRALIA W-LEAGUE KICKLIVE
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB WS WANDERERS WOMEN VS ADELAIDE UNITED WOMEN AUSTRALIA W-LEAGUE SERVER 1 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfteZrKeJttG/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB WS WANDERERS WOMEN VS ADELAIDE UNITED WOMEN AUSTRALIA W-LEAGUE SERVER 2 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4gGfteZrKeJttG/playlist.m3u8
 # ===== SOURCE 15 =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",14:00 WIB WS WANDERERS W VS ADELAIDE W AUSTRALIA A-LEAGUE FAWA
