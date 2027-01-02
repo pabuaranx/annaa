@@ -45,6 +45,10 @@ http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB EASTERN DISTRICT VS LEE MAN CHINESE HONG KONG PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdZiXVbR2Lz3Ax/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB ABAHANI LIMITED DHAKA VS FORTIS FC BANGLADESH PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxjZL3GBVZUpPXoon/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB DHAKA WANDERERS VS RAHMATGONJ MFS BANGLADESH PREMIER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxjZL3GAzzEW9ntp8/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB WS WANDERERS WOMEN VS ADELAIDE UNITED WOMEN AUSTRALIA W-LEAGUE SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfteZrKeJttG/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB WS WANDERERS WOMEN VS ADELAIDE UNITED WOMEN AUSTRALIA W-LEAGUE SERVER 2 KICKLIVE
@@ -53,9 +57,23 @@ https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4gGfteZrKeJttG/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJSj9hvrmXTbZA/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:30 WIB TAICHUNG BLUE WHALE WOMEN VS TAIPEI BRAO WOMEN CHINESE TAIWAN MULAN FOOTBALL LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUUfvnfveLEC/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAN UNITED VS YANGON CITY MYANMAR PROFESSIONAL LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5TJxeJ8PztvKr/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB KANDAL UNITED VS PHNOM PENH CITY FC CAMBODIAN LEAGUE 2 KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUUdjJoSpR5J/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB SHAOGUAN TEAM VS ZHANJIANG REDIAN GUANGDONG SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUeZbCq9GXGC/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB NANSHA CONSTRUCTION YOUTH VS GUANGZHOU HUADU RED TREASURE GUANGDONG SUPER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUe51xWuXcGY/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB GAOZHOU UNITED VS WUHUA HUAJING GUANGDONG SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTUe2pUeRhh7e/playlist.m3u8
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB YANGJIANG TEAM VS GUANGDONG GUANGZHOU POWER U20 GUANGDONG SUPER LEAGUE KICKLIVE
+https://apxvf0ws91.yarncdn.live/live/sd-6MxgLJTTosEjSefuA8/playlist.m3u8
 # ===== SOURCE 15 =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:40 WIB SYDNEY FC VS BRISBANE ROAR AUSTRALIA A-LEAGUE FAWA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/bbbb.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",15:30 WIB ADELAIDE VS SOUTH EAST MELBOURNE BASKETBALL NBL FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -80,15 +98,13 @@ http://193.47.62.55/hls/bbbbAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 15:40 WIB SYDNEY FC VS BRISBANE ROAR AUSTRALIA A-LEAGUE FAWA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/bbbb.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp" group-title="LIVE EVENT",[ BELUM MULAI ] 15:45 WIB ALPINE SKIING WORLD CUP SLOVENIA CROSS-COUNTRY SKIING FAWA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/bbbbAA.m3u8
 # ===== SOURCE 16 =====
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:40 WIB SYDNEY FC VS CLB BRISBANE ROAR COLATV
+https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB WS WANDERERS NÁ»¯ VS ADELAIDE NÁ»¯ COLATV
 https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB EASTERN DISTRICT SA VS LEE MAN WARRIORS COLATV
@@ -97,7 +113,5 @@ https://live05.wecile.app/live/07808742.m3u8
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",15:30 WIB ADELAIDE 36ERS VS SOUTH EAST MELBOURNE COLATV
 https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 15:40 WIB SYDNEY FC VS CLB BRISBANE ROAR COLATV
-https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",[ BELUM MULAI ] 16:00 WIB HANTHARWADY UTD VS FC DAGON STAR COLATV
 https://live05.wecile.app/live/16226575.m3u8
