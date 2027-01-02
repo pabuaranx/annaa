@@ -26,10 +26,6 @@ http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 # ===== SOURCE 14 =====
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",14:00 WIB EASTERN DISTRICT VS LEE MAN CHINESE HONG KONG PREMIER LEAGUE KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdZiXVbR2Lz3Ax/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB SYDNEY FC WOMEN VS BRISBANE ROAR WOMEN AUSTRALIA W-LEAGUE SERVER 1 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfuBLaWMsj2p/playlist.m3u8
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",12:50 WIB SYDNEY FC WOMEN VS BRISBANE ROAR WOMEN AUSTRALIA W-LEAGUE SERVER 2 KICKLIVE
-https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4gGfuBLaWMsj2p/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB CANBERRA UNITED WOMEN VS MELBOURNE VICTORY WOMEN AUSTRALIA W-LEAGUE SERVER 1 KICKLIVE
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGfu996dt3osv/playlist.m3u8
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://raw.githubusercontent.com/pabuaranx/annaa/refs/heads/main/ev-kecil.webp",13:00 WIB CANBERRA UNITED WOMEN VS MELBOURNE VICTORY WOMEN AUSTRALIA W-LEAGUE SERVER 2 KICKLIVE
